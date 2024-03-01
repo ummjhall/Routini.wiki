@@ -12,7 +12,7 @@
   Users should be able to update their habits/dailies/todos. <br>
   Users should be able to delete their habits/dailies/todos. <br>
 ### _Rewards_ <br>
-  <>Users should be able to view reward items under the Tasks tab. <br>
+  Users should be able to view reward items under the Tasks tab. <br>
   Users should be able to create new reward items. <br>
   Users should be able to update their reward items. <br>
   Users should be able to delete their reward items. <br>
