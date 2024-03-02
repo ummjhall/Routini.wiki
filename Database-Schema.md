@@ -1,13 +1,13 @@
-Table users {
-  id int [pk, increment] // auto-increment
-  firstName varchar
-  lastName varchar
-  email varchar
-  username varchar
-  password varchar
-  createdAt datetime
-  updatedAt datetime
-}
+Table users { <br>
+  id int [pk, increment] // auto-increment <br>
+  firstName varchar <br>
+  lastName varchar <br>
+  email varchar <br>
+  username varchar <br>
+  password varchar <br>
+  createdAt datetime <br>
+  updatedAt datetime <br>
+} <br>
 
 Table avatars {
   id int [pk]
