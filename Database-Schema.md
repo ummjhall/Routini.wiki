@@ -1,4 +1,4 @@
-# Table users { <br>
+Table users { <br>
   id int [pk, increment] <br>
   firstName varchar <br>
   lastName varchar <br>
@@ -9,7 +9,7 @@
   updatedAt datetime <br>
 } <br>
 
-# Table avatars { <br>
+Table avatars { <br>
   id int [pk, increment] <br>
   userId int <br>
   name varchar <br>
@@ -26,7 +26,7 @@
   updatedAt datetime <br>
 } <br>
 
-# Table tasks { <br>
+Table tasks { <br>
   id int [pk, increment] <br>
   userId int <br>
   task_name varchar <br>
@@ -40,7 +40,7 @@
   updatedAt datetime <br>
 } <br>
 
-# Table inventory { <br>
+Table inventory { <br>
   id int [pk, increment] <br>
   userId int <br>
   itemId int <br>
@@ -48,7 +48,7 @@
   updatedAt datetime <br>
 } <br>
 
-# Table items { <br>
+Table items { <br>
   id int [pk, increment] <br>
   type varchar <br>
   name varchar <br>
@@ -59,7 +59,7 @@
   updatedAt datetime <br>
 } <br>
 
-# Table rewards { <br>
+Table rewards { <br>
   id int [pk, increment] <br>
   type varchar <br>
   name varchar <br>
@@ -69,7 +69,7 @@
   updatedAt datetime <br>
 } <br>
 
-# Table images { <br>
+Table images { <br>
   id int [pk, increment] <br>
   url varchar <br>
   imageableId int <br>
