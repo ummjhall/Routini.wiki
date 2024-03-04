@@ -1,9 +1,27 @@
-Login and Signup: <br>
-As a new user, I would like to be able to create an account. <br>
-As a new user, I would like to be assured that my password and personal info is secure. <br>
-As a user, I would like to be able to log in using either my username or email. <br>
-As a user, I would like to be redirected to the main tasks page after logging in. <br>
-As a user, I would like to be redirected to the login page after logging out. <br>
+## Login, Signup, Logout
+As a logged-in user, I want to be redirected to my personal home page upon navigating to the site's home page.
+As a new or logged-out user, I want to see a landing page when I navigate to the site's home page.
+On the landing page, I should see a description and promotion of the site, encouraging me to sign up.
+On the landing page, a signup form should be prominently displayed.
+On the landing page, I should see a login link for existing users returning to the site.
+After signing up, I should be redirected to my new personal home page.
+Clicking the login link should redirect me to the login form page.
+I should be able to log in using either my username or email.
+After logging in, I should be redirected to my personal home page.
+After logging out, I should be redirected to the site's landing page.
+
+## Navigation Bar
+
+
+
+
+
+
+
+
+
+
+------------------------------------------------------------------------
 
 General: <br>
 As a user, I would like the main page to show all of my habits, dailies, to-dos, and rewards. <br>
