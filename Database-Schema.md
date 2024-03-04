@@ -27,55 +27,55 @@ Table avatars { <br>
 } <br>
 
 Table tasks { <br>
-  id int [pk, increment] <br>
-  userId int <br>
-  task_name varchar <br>
-  type varchar <br>
-  description text <br>
-  difficulty int <br>
-  start_date date <br>
-  repeats_every int <br>
-  due_date int <br>
-  createdAt datetime <br>
-  updatedAt datetime <br>
+  > id int [pk, increment] <br>
+  > userId int <br>
+  > task_name varchar <br>
+  > type varchar <br>
+  > description text <br>
+  > difficulty int <br>
+  > start_date date <br>
+  > repeats_every int <br>
+  > due_date int <br>
+  > createdAt datetime <br>
+  > updatedAt datetime <br>
 } <br>
 
 Table inventory { <br>
-  id int [pk, increment] <br>
-  userId int <br>
-  itemId int <br>
-  createdAt datetime <br>
-  updatedAt datetime <br>
+  > id int [pk, increment] <br>
+  > userId int <br>
+  > itemId int <br>
+  > createdAt datetime <br>
+  > updatedAt datetime <br>
 } <br>
 
 Table items { <br>
-  id int [pk, increment] <br>
-  type varchar <br>
-  name varchar <br>
-  strength int <br>
-  rarity varchar <br>
-  cost int <br>
-  createdAt datetime <br>
-  updatedAt datetime <br>
+  > id int [pk, increment] <br>
+  > type varchar <br>
+  > name varchar <br>
+  > strength int <br>
+  > rarity varchar <br>
+  > cost int <br>
+  > createdAt datetime <br>
+  > updatedAt datetime <br>
 } <br>
 
 Table rewards { <br>
-  id int [pk, increment] <br>
-  type varchar <br>
-  name varchar <br>
-  description varchar <br>
-  cost int <br>
-  createdAt datetime <br>
-  updatedAt datetime <br>
+  > id int [pk, increment] <br>
+  > type varchar <br>
+  > name varchar <br>
+  > description varchar <br>
+  > cost int <br>
+  > createdAt datetime <br>
+  > updatedAt datetime <br>
 } <br>
 
 Table images { <br>
-  id int [pk, increment] <br>
-  url varchar <br>
-  imageableId int <br>
-  imageableType varchar <br>
-  createdAt datetime <br>
-  updatedAt datetime <br>
+  > id int [pk, increment] <br>
+  > url varchar <br>
+  > imageableId int <br>
+  > imageableType varchar <br>
+  > createdAt datetime <br>
+  > updatedAt datetime <br>
 } <br>
 
 Ref: "users"."id" - "avatars"."userId" <br>
