@@ -10,20 +10,20 @@ Table users { <br>
 } <br>
 
 Table avatars { <br>
-  id int [pk, increment] <br>
-  userId int <br>
-  name varchar <br>
-  biography text <br>
-  level int <br>
-  health int <br>
-  experience int <br>
-  coins int <br>
-  gems int <br>
-  equip_head varchar <br>
-  equip_main varchar <br>
-  equip_armor varchar <br>
-  createdAt datetime <br>
-  updatedAt datetime <br>
+  > id int [pk, increment] <br>
+  > userId int <br>
+  > name varchar <br>
+  > biography text <br>
+  > level int <br>
+  > health int <br>
+  > experience int <br>
+  > coins int <br>
+  > gems int <br>
+  > equip_head varchar <br>
+  > equip_main varchar <br>
+  > equip_armor varchar <br>
+  > createdAt datetime <br>
+  > updatedAt datetime <br>
 } <br>
 
 Table tasks { <br>
