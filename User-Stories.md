@@ -1,16 +1,34 @@
-## Login, Signup, Logout
+## Login and Signup
 As a logged-in user, I want to be redirected to my personal home page upon navigating to the site's home page. <br>
 As a new or logged-out user, I want to see a landing page when I navigate to the site's home page. <br>
 On the landing page, I should see a description and promotion of the site, encouraging me to sign up. <br>
 On the landing page, a signup form should be prominently displayed. <br>
 On the landing page, I should see a login link for existing users returning to the site. <br>
-After signing up, I should be redirected to my new personal home page. <br>
+After signing up, I want to be signed in automatically and be redirected to my new personal home page. <br>
 Clicking the login link should redirect me to the login form page. <br>
 I should be able to log in using either my username or email. <br>
+When logging in or signing up, if there are errors, I want to be notified of what those errors are. <br>
+As a third party evaluating the site, I want to be able to click a button to instantly log in as a demo user. <br>
 After logging in, I should be redirected to my personal home page. <br>
-After logging out, I should be redirected to the site's landing page. <br>
+After refreshing any page, I want to stay signed in. <br>
 
 ## Navigation Bar
+As a visitor or logged-in user, I want to see the site's logo on the left of the navigation bar on every page. <br>
+When I click the logo, I want to return to the home page. <br>
+I want to see the name of the site and the site's favicon in the browser tab. <br>
+As a logged-in user, I expect to see a button to sign out on the right of the navigation bar on every page. <br>
+After logging out, I should be redirected to the site's landing page. <br>
+As a logged-in user, I want to be able to open my user menu from a button on the navigation bar on every page. <br>
+
+## General
+
+## Avatar
+
+## Tasks
+
+## Rewards
+
+## Inventory
 
 
 
