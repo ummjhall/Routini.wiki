@@ -18,10 +18,3 @@
   Users should be able to equip (create) items. <br>
   Users should be able to update their equipped items. <br>
   Users should be able to delete items from their inventory. <br>
-### _Bonus: Drag and Drop_ <br>
-  Users should be able to drag and drop items within the same category. <br>
-### _Bonus: Level Up + Shop_ <br>
-  Users should be able to gain experience by completing tasks. <br>
-  Users should be able to level up and see their level change. <br>
-  Users should be able to earn gold as a result of their successes! <br>
-  Users should be able to travel to the shop and purchase special items! <br>
