@@ -1,2 +1,1 @@
-# Welcome to the \<\<Habitica\>\> wiki!
-
+# Welcome to the Routini wiki!
