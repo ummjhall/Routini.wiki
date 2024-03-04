@@ -7,7 +7,7 @@ Table users { <br>
   > password varchar <br>
   > createdAt datetime <br>
   > updatedAt datetime <br>
-} <br>
+< } <br>
 
 Table avatars { <br>
   > id int [pk, increment] <br>
