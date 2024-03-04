@@ -1,12 +1,12 @@
 Table users { <br>
   > id int [pk, increment] <br>
-  firstName varchar <br>
-  lastName varchar <br>
-  email varchar <br>
-  username varchar <br>
-  password varchar <br>
-  createdAt datetime <br>
-  updatedAt datetime <br>
+  > firstName varchar <br>
+  > lastName varchar <br>
+  > email varchar <br>
+  > username varchar <br>
+  > password varchar <br>
+  > createdAt datetime <br>
+  > updatedAt datetime <br>
 } <br>
 
 Table avatars { <br>
