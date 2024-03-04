@@ -1,5 +1,5 @@
 Table users { <br>
-  id int [pk, increment] // auto-increment <br>
+  id int [pk, increment] <br>
   firstName varchar <br>
   lastName varchar <br>
   email varchar <br>
@@ -10,66 +10,78 @@ Table users { <br>
 } <br>
 
 Table avatars { <br>
-  id int [pk] <br>
-  ownerId int [ref: - users.id] // inline relationship (one-to-one) <br>
+  id int [pk, increment] <br>
+  userId int <br>
   name varchar <br>
   biography text <br>
-  race varchar <br>
   level int <br>
-  createdAt datetime <br>
-  updatedAt datetime <br>
-} <br>
-
-Table stats { <br>
-  id int [pk] <br>
-  userId int [ref: - users.id] // inline relationship (one-to-one) <br>
-  userLevel int <br>
   health int <br>
   experience int <br>
   coins int <br>
   gems int <br>
+  equip_head varchar <br>
+  equip_main varchar <br>
+  equip_armor varchar <br>
   createdAt datetime <br>
   updatedAt datetime <br>
-}
+} <br>
 
 Table tasks { <br>
-  id int [pk] <br>
-  userId int [ref: > users.id] // inline relationship (many-to-one) <br>
-  name varchar <br>
+  id int [pk, increment] <br>
+  userId int <br>
+  task_name varchar <br>
+  type varchar <br>
   description text <br>
   difficulty int <br>
-  recurring string <br>
+  start_date date <br>
+  repeats_every int <br>
   due_date int <br>
   createdAt datetime <br>
   updatedAt datetime <br>
 } <br>
 
-Table equipment { <br>
-  id int [pk] <br>
+Table inventory { <br>
+  id int [pk, increment] <br>
+  userId int <br>
+  itemId int <br>
+  createdAt datetime <br>
+  updatedAt datetime <br>
+} <br>
+
+Table items { <br>
+  id int [pk, increment] <br>
   type varchar <br>
   name varchar <br>
   strength int <br>
-  class int <br>
   rarity varchar <br>
-  equipped boolean <br>
+  cost int <br>
   createdAt datetime <br>
   updatedAt datetime <br>
 } <br>
 
 Table rewards { <br>
-  id int [pk] <br>
+  id int [pk, increment] <br>
   type varchar <br>
   name varchar <br>
+  description varchar <br>
+  cost int <br>
   createdAt datetime <br>
   updatedAt datetime <br>
 } <br>
 
-Table inventory { <br>
-  id int [pk] <br>
-  userId int [ref: > users.id] <br>
-  equipmentId int [ref: > equipment.id] <br>
+Table images { <br>
+  id int [pk, increment] <br>
+  url varchar <br>
+  imageableId int <br>
+  imageableType varchar <br>
   createdAt datetime <br>
   updatedAt datetime <br>
-}
+} <br>
 
+Ref: "users"."id" - "avatars"."userId" <br>
+Ref: "users"."id" < "tasks"."userId" <br>
 Ref: "users"."id" < "rewards"."id" <br>
+Ref: "users"."id" < "inventory"."userId" <br>
+Ref: "items"."id" < "inventory"."itemId" <br>
+Ref: "images"."imageableId" - "avatars"."id" <br>
+Ref: "images"."imageableId" - "items"."id" <br>
