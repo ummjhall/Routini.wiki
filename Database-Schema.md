@@ -1,5 +1,5 @@
 Table users { <br>
-  id int [pk, increment] <br>
+  > id int [pk, increment] <br>
   firstName varchar <br>
   lastName varchar <br>
   email varchar <br>
