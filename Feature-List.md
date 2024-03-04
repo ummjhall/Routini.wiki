@@ -1,4 +1,3 @@
-## **Feature List:** <br>
 ### _User Avatars_ <br>
   Users should be able to view their custom avatar. <br>
   Users should be able to create their custom avatar. <br>
