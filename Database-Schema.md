@@ -42,7 +42,7 @@
 
 ### Table inventory { <br>
   > id int [pk, increment] <br>
-  > userId int <br>
+  > avatarId int <br>
   > itemId int <br>
   > createdAt datetime <br>
   > updatedAt datetime <br>
@@ -81,7 +81,7 @@
 Ref: "users"."id" - "avatars"."userId" <br>
 Ref: "users"."id" < "tasks"."userId" <br>
 Ref: "users"."id" < "rewards"."id" <br>
-Ref: "users"."id" < "inventory"."userId" <br>
+Ref: "avatars"."id" < "inventory"."avatarId" <br>
 Ref: "items"."id" < "inventory"."itemId" <br>
 Ref: "images"."imageableId" - "avatars"."id" <br>
 Ref: "images"."imageableId" - "items"."id" <br>
