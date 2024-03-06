@@ -35,7 +35,7 @@
   > difficulty int <br>
   > start_date date <br>
   > repeats_every int <br>
-  > due_date int <br>
+  > due_date date <br>
   > createdAt datetime <br>
   > updatedAt datetime <br>
 } <br>
