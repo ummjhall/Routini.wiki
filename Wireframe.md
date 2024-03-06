@@ -4,6 +4,9 @@
 ## Tasks Page
 <img width="758" alt="tasks" src="https://github.com/ummjhall/Routini/assets/5157463/969fb612-30fd-422e-837e-6b371f1a07cb">
 
+## Inventory Page
+<img width="758" alt="inventory" src="https://github.com/ummjhall/Routini/assets/5157463/ba44ad56-fbb7-442b-8d67-c46f0c7dd23e">
+
 ## Login Page
 <img width="758" alt="login" src="https://github.com/ummjhall/Routini/assets/5157463/cf7aa8ea-447c-40a5-ad47-611b2000a7a7">
 
