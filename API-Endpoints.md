@@ -1,7 +1,7 @@
-# INVENTORY
-## Get all Equipment available for purchase for the Current User
+## INVENTORY
+### Get all Equipment available for purchase for the Current User
 
-### Request
+#### Request
 Method: GET
 URL: '/equipment'
 Body: none
