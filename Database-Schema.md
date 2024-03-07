@@ -1,4 +1,4 @@
-![Routini Schema 24 03 07](https://github.com/ummjhall/Routini/assets/131756569/7158e61d-356e-4b60-a2da-911a16b9a8a4)
+<img width="758" alt="schema" src="https://github.com/ummjhall/Routini/assets/131756569/7158e61d-356e-4b60-a2da-911a16b9a8a4">
 
 ### users {
   id int [pk, increment] <br>
