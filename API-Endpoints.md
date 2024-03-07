@@ -1,4 +1,5 @@
 ## INVENTORY
+
 ### Get all Equipment available for purchase for the Current User
 
 #### Request
@@ -24,11 +25,9 @@ Body:
   ]
 }
 
-Get all of the Current User's Equipment
-Require Authentication: true
+### Get all of the Current User's Equipment
 
-Request
-
+#### Request
 Method: GET
 URL: '/equipment/current'
 Body: none
