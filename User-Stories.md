@@ -1,7 +1,7 @@
 ### Login and Signup
-As a logged-in user, I want to be redirected to my personal home page upon navigating to the site's home page. <br>
-As a new or logged-out user, I want to see a landing page when I navigate to the site's home page. <br>
-On the landing page, I should see a description and promotion of the site, encouraging me to sign up. <br>
+As a logged-in user, I want to be redirected to my personal home page upon navigating to the site's home page. 
+As a new or logged-out user, I want to see a landing page when I navigate to the site's home page. 
+On the landing page, I should see a description and promotion of the site, encouraging me to sign up. 
 On the landing page, a signup form should be prominently displayed. <br>
 On the landing page, I should see a login link for existing users returning to the site. <br>
 After signing up, I want to be signed in automatically and be redirected to my new personal home page. <br>
@@ -22,14 +22,9 @@ As a logged-in user, I want to be able to open my user menu from a button on the
 The navigation bar should have links to my main page, my inventory, the shop, and my profile. <br>
 As a user, I would like the nav bar to have links to my main tasks page, my inventory, the shop, and my profile. <br>
 
-### User Home Page
-As a logged-in user, I want to see my avatar and stats at the top of the page under the navigation bar. <br>
-As a logged-in user, I want be able to easily see all of my tasks separated by type on one page. <br>
-As a logged-in user, I want to be able to see my rewards at the same time as my tasks. <br>
-
 ### Avatar
 As a new user, I want to be able to set up my own custom avatar. <br>
-On the main page, I want to see my avatar and stats at the top of the page under the navigation bar. <br>
+As a logged-in user, I want to see my avatar and stats at the top of every page under the navigation bar. <br>
 As I buy or collect items, I want to be able to equip my avatar with some of those items such as weapons and armor. <br>
 I want to be able to customize my avatar at any time, including editing the name and bio, and changing equipment. <br>
 I want to be able to click on my avatar to see more detailed stats about my avatar. <br>
