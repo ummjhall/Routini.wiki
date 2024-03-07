@@ -1,7 +1,7 @@
 ### Login and Signup
-As a logged-in user, I want to be redirected to my personal home page upon navigating to the site's home page. 
-As a new or logged-out user, I want to see a landing page when I navigate to the site's home page. 
-On the landing page, I should see a description and promotion of the site, encouraging me to sign up. 
+As a logged-in user, I want to be redirected to my personal home page upon navigating to the site's home page.  
+As a new or logged-out user, I want to see a landing page when I navigate to the site's home page.  
+On the landing page, I should see a description and promotion of the site, encouraging me to sign up.  
 On the landing page, a signup form should be prominently displayed. <br>
 On the landing page, I should see a login link for existing users returning to the site. <br>
 After signing up, I want to be signed in automatically and be redirected to my new personal home page. <br>
