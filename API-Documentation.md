@@ -4,7 +4,8 @@
 
 All endpoints that require a current user to be logged in.
 
-* Request: endpoints that require authentication
+* Request: Endpoints that require authentication
+
 * Error Response: Require authentication
   * Status Code: 401
   * Headers:
@@ -22,7 +23,8 @@ All endpoints that require a current user to be logged in.
 All endpoints that require authentication and the current user does not have the
 correct role(s) or permission(s).
 
-* Request: endpoints that require proper authorization
+* Request: Endpoints that require proper authorization
+
 * Error Response: Require proper authorization
   * Status Code: 403
   * Headers:
@@ -40,12 +42,13 @@ correct role(s) or permission(s).
 Returns the information about the current user that is logged in.
 
 * Require Authentication: true
+
 * Request
-  * Method: get
+  * Method: GET
   * URL: '/session'
   * Body: none
 
-* Successful Response when there is a logged in user
+* Successful Response when there is a logged-in user
   * Status Code: 200
   * Headers:
     * Content-Type: application/json
@@ -55,15 +58,15 @@ Returns the information about the current user that is logged in.
     {
       "user": {
         "id": 1,
-        "firstName": "John",
-        "lastName": "Smith",
+        "first_name": "John",
+        "last_name": "Smith",
         "email": "john.smith@gmail.com",
         "username": "JohnSmith"
       }
     }
     ```
 
-* Successful Response when there is no logged in user
+* Successful Response when there is no logged-in user
   * Status Code: 200
   * Headers:
     * Content-Type: application/json
@@ -81,8 +84,9 @@ Logs in a current user with valid credentials and returns the current user's
 information.
 
 * Require Authentication: false
+
 * Request
-  * Method: post
+  * Method: POST
   * URL: '/session'
   * Headers:
     * Content-Type: application/json
@@ -105,8 +109,8 @@ information.
     {
       "user": {
         "id": 1,
-        "firstName": "John",
-        "lastName": "Smith",
+        "first_name": "John",
+        "last_name": "Smith",
         "email": "john.smith@gmail.com",
         "username": "JohnSmith"
       }
@@ -147,8 +151,9 @@ Creates a new user, logs them in as the current user, and returns the current
 user's information.
 
 * Require Authentication: false
+
 * Request
-  * Method: post
+  * Method: POST
   * URL: '/users'
   * Headers:
     * Content-Type: application/json
@@ -156,8 +161,8 @@ user's information.
 
     ```json
     {
-      "firstName": "John",
-      "lastName": "Smith",
+      "first_name": "John",
+      "last_name": "Smith",
       "email": "john.smith@gmail.com",
       "username": "JohnSmith",
       "password": "secret password"
@@ -174,8 +179,8 @@ user's information.
     {
       "user": {
         "id": 1,
-        "firstName": "John",
-        "lastName": "Smith",
+        "first_name": "John",
+        "last_name": "Smith",
         "email": "john.smith@gmail.com",
         "username": "JohnSmith"
       }
@@ -224,21 +229,22 @@ user's information.
       "errors": {
         "email": "Invalid email",
         "username": "Username is required",
-        "firstName": "First Name is required",
-        "lastName": "Last Name is required"
+        "first_name": "First Name is required",
+        "last_name": "Last Name is required"
       }
     }
     ```
 
 ## AVATARS
 
-### Get users Avatar
+### Get user's Avatar
 
-Returns the current users avatar.
+Returns the current user's avatar.
 
 * Require Authentication: true
+
 * Request
-  * Method: get
+  * Method: GET
   * URL: '/avatars/current'
   * Body: none
 
@@ -251,64 +257,68 @@ Returns the current users avatar.
     ```json
     {
       "id": 1,
-      "userId": 1,
+      "user_id": 1,
       "name": "Nmilin",
-      "biography": "About Me",
+      "bio": "About Me",
       "level": 7,
       "health": 46,
-      "experience": 654,
-      "coins": 46,
+      "exp": 654,
+      "gold": 46,
       "gems": 222,
       "equip_head_id": 3,
       "equip_main_id": 2,
       "equip_armor_id": 1,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36",
-      "avatarImage": "image url"
+      "created_at": "2021-11-19 20:39:36",
+      "updated_at": "2021-11-19 20:39:36",
+      "avatar_image": "image url"
     }
     ```
 
-### Create users Avatar
+### Create user's Avatar
 
-Returns the current users avatar.
+Creates the current user's avatar.
 
 * Require Authentication: true
+
 * Request
-  * Method: get
+  * Method: GET
   * URL: '/avatars'
   * Body:
-      ```json
-      {
-        "name": "Nmilin",
-        "biography": "About Me",
-      }
-      ```
+
+    ```json
+    {
+      "name": "Nmilin",
+      "bio": "About Me"
+    }
+    ```
 
 * Successful Response
   * Status Code: 201
   * Headers:
     * Content-Type: application/json
   * Body:
+
     ```json
     {
       "Avatar": [
         {
           "name": "Nmilin",
-          "biography": "About Me",
+          "bio": "About Me",
           "level": 0,
-          "health": 46,
-          "experience": 0,
-          "coins": 0,
+          "health": 50,
+          "exp": 0,
+          "gold": 0,
           "gems": 0,
-          "equip_head": null,
-          "equip_main": null,
-          "equip_armor": null,
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36",
+          "equip_head_id": null,
+          "equip_main_id": null,
+          "equip_armor_id": null,
+          "created_at": "2021-11-19 20:39:36",
+          "updated_at": "2021-11-19 20:39:36"
         }
       ]
     }
     ```
+
 ## TASKS
 
 ### Get all Tasks of the Current User
@@ -316,8 +326,9 @@ Returns the current users avatar.
 Returns all the tasks written by the current user.
 
 * Require Authentication: true
+
 * Request
-  * Method: get
+  * Method: GET
   * URL: '/tasks/current'
   * Body: none
 
@@ -332,29 +343,30 @@ Returns all the tasks written by the current user.
       "Tasks": [
         {
           "id": 1,
-          "userId": 1,
-          "task_name": "Name",
+          "user_id": 1,
+          "title": "Name",
           "type": "habits",
           "description": "wash the dishes",
           "difficulty": 4,
           "start_date": "2021-11-19 20:39:36",
           "repeats_every": 7,
           "due_date": "2021-11-20 20:39:36",
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36"
+          "created_at": "2021-11-19 20:39:36",
+          "updated_at": "2021-11-19 20:39:36"
         }
       ]
     }
     ```
 
-<!-- ### Get task by id
+### Get Task by id
 
-Returns all the reviews that belong to a spot specified by id.
+Returns details of a Task.
 
 * Require Authentication: false
+
 * Request
-  * Method: get
-  * URL: '/tasks/:taskId'
+  * Method: GET
+  * URL: '/tasks/<task_id>'
   * Body: none
 
 * Successful Response
@@ -364,22 +376,22 @@ Returns all the reviews that belong to a spot specified by id.
   * Body:
 
     ```json
-        {
-          "id": 1,
-          "userId": 1,
-          "task_name": "Name",
-          "type": "habits",
-          "description": "wash the dishes",
-          "difficulty": 4,
-          "start_date": "2021-11-19 20:39:36",
-          "repeats_every": 7,
-          "due_date": "2021-11-20 20:39:36",
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36"
-        }
+    {
+      "id": 1,
+      "user_id": 1,
+      "title": "Name",
+      "type": "habits",
+      "description": "wash the dishes",
+      "difficulty": 4,
+      "start_date": "2021-11-19 20:39:36",
+      "repeats_every": 7,
+      "due_date": "2021-11-20 20:39:36",
+      "created_at": "2021-11-19 20:39:36",
+      "updated_at": "2021-11-19 20:39:36"
+    }
     ```
 
-* Error response: Couldn't find a task with the specified id
+* Error response: Couldn't find a Task with the specified id
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
@@ -389,29 +401,31 @@ Returns all the reviews that belong to a spot specified by id.
     {
       "message": "Task couldn't be found"
     }
-    ``` -->
+    ```
 
-### Create a task for a user based on the user's id
+### Create a Task for a user based on the user's id
 
-Create and return a new task for a user specified by id.
+Creates and returns a new task for a user specified by id.
 
 * Require Authentication: true
+
 * Request
-  * Method: post
+  * Method: POST
   * URL: '/tasks'
   * Headers:
     * Content-Type: application/json
   * Body:
+
     ```json
-        {
-          "task_name": "Name",
-          "type": "habits",
-          "description": "wash the dishes",
-          "difficulty": 4,
-          "start_date": "2021-11-19 20:39:36",
-          "repeats_every": 7,
-          "due_date": "2021-11-20 20:39:36",
-        }
+    {
+      "title": "Name",
+      "type": "habits",
+      "description": "wash the dishes",
+      "difficulty": 4,
+      "start_date": "2021-11-19 20:39:36",
+      "repeats_every": 7,
+      "due_date": "2021-11-20 20:39:36"
+    }
     ```
 
 * Successful Response
@@ -421,19 +435,19 @@ Create and return a new task for a user specified by id.
   * Body:
 
     ```json
-        {
-          "id": 1,
-          "userId": 1,
-          "task_name": "Name",
-          "type": "habits",
-          "description": "wash the dishes",
-          "difficulty": 4,
-          "start_date": "2021-11-19 20:39:36",
-          "repeats_every": 7,
-          "due_date": "2021-11-20 20:39:36",
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36"
-        }
+    {
+      "id": 1,
+      "user_id": 1,
+      "title": "Name",
+      "type": "habits",
+      "description": "wash the dishes",
+      "difficulty": 4,
+      "start_date": "2021-11-19 20:39:36",
+      "repeats_every": 7,
+      "due_date": "2021-11-20 20:39:36",
+      "created_at": "2021-11-19 20:39:36",
+      "updated_at": "2021-11-19 20:39:36"
+    }
     ```
 
 * Error Response: Body validation errors
@@ -446,35 +460,37 @@ Create and return a new task for a user specified by id.
     {
       "message": "Bad Request",
       "errors": {
-          "task_name": "Task name is required",
-          "type": "Task type is required",
-          "description": "Task description is required",
-          "difficulty": "Difficulty is required",
-          "start_date": "Task start date is required",
+        "title": "Task name is required",
+        "type": "Task type is required",
+        "description": "Task description is required",
+        "difficulty": "Difficulty is required",
+        "start_date": "Task start date is required"
       }
     }
     ```
+
 ### Edit a Task
 
-Update and return an existing review.
+Updates and returns an existing Task.
 
 * Require Authentication: true
-* Require proper authorization: Review must belong to the current user
+* Require proper authorization: Task must belong to the current user
+
 * Request
-  * Method: put
-  * URL: '/tasks/:taskId'
+  * Method: PUT
+  * URL: '/tasks/<task_id>'
   * Headers:
     * Content-Type: application/json
   * Body:
 
     ```json
     {
-      "task_name": "Name",
+      "title": "Name",
       "type": "habits",
       "description": "wash the dishes",
       "difficulty": 4,
       "start_date": "2021-11-19 20:39:36",
-      "repeats_every": 7,
+      "repeats_every": 7
     }
     ```
 
@@ -487,16 +503,16 @@ Update and return an existing review.
     ```json
     {
       "id": 1,
-      "userId": 1,
-      "task_name": "Name",
+      "user_id": 1,
+      "title": "Name",
       "type": "habits",
       "description": "wash the dishes",
       "difficulty": 4,
       "start_date": "2021-11-19 20:39:36",
       "repeats_every": 7,
       "due_date": "2021-11-20 20:39:36",
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36"
+      "created_at": "2021-11-19 20:39:36",
+      "updated_at": "2021-11-19 20:39:36"
     }
     ```
 
@@ -510,11 +526,11 @@ Update and return an existing review.
     {
       "message": "Bad Request",
       "errors": {
-        "task_name": "Task name is required",
+        "title": "Task name is required",
         "type": "Task type is required",
         "description": "Task description is required",
         "difficulty": "Difficulty is required",
-        "start_date": "Task start date is required",
+        "start_date": "Task start date is required"
       }
     }
     ```
@@ -533,13 +549,14 @@ Update and return an existing review.
 
 ### Delete a Task
 
-Delete an existing task.
+Deletes an existing task.
 
 * Require Authentication: true
 * Require proper authorization: Task must belong to the current user
+
 * Request
-  * Method: delete
-  * URL: '/tasks/:taskId'
+  * Method: DELETE
+  * URL: '/tasks/<task_id>'
   * Body: none
 
 * Successful Response
@@ -554,7 +571,7 @@ Delete an existing task.
     }
     ```
 
-* Error response: Couldn't find a Review with the specified id
+* Error response: Couldn't find a Task with the specified id
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
@@ -566,15 +583,16 @@ Delete an existing task.
     }
     ```
 
-## Rewards
+## REWARDS
 
 ### Get all of the Current User's Rewards
 
-Return all the bookings that the current user has made.
+Returns all Rewards that the current user has made.
 
 * Require Authentication: true
+
 * Request
-  * Method: get
+  * Method: GET
   * URL: '/rewards'
   * Body: none
 
@@ -589,24 +607,26 @@ Return all the bookings that the current user has made.
       "Rewards": [
         {
           "id": 1,
-          "userId": 1,
+          "user_id": 1,
           "type": "custom",
-          "name": "Eat Icecream",
-          "description": "Enjoy 4oz of your favorite icecream.",
+          "title": "Eat ice cream",
+          "description": "Enjoy 4oz of your favorite ice cream.",
           "cost": 20,
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36"
-        },
+          "created_at": "2021-11-19 20:39:36",
+          "updated_at": "2021-11-19 20:39:36"
+        }
       ]
     }
     ```
+
 ### Create a Reward
 
-Create a new reward.
+Creates and returns a new Reward.
 
 * Require Authentication: true
+
 * Request
-  * Method: post
+  * Method: POST
   * URL: '/rewards'
   * Headers:
     * Content-Type: application/json
@@ -615,9 +635,9 @@ Create a new reward.
     ```json
     {
       "type": "custom",
-      "name": "Eat Pizza",
+      "title": "Eat Pizza",
       "description": "My description",
-      "cost": 20,
+      "cost": 20
     }
     ```
 
@@ -630,13 +650,13 @@ Create a new reward.
     ```json
     {
       "id": 1,
-      "userId": 1,
+      "user_id": 1,
       "type": "custom",
-      "name": "Eat Pizza",
+      "title": "Eat Pizza",
       "description": "My description",
       "cost": 20,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-22 20:39:36"
+      "created_at": "2021-11-19 20:39:36",
+      "updated_at": "2021-11-22 20:39:36"
     }
     ```
 
@@ -650,20 +670,24 @@ Create a new reward.
     {
       "message": "Bad Request",
       "errors": {
-        "endDate": "endDate cannot come before startDate"
+        "type": "Type is required",
+        "title": "Title is required",
+        "description": "Description is required",
+        "cost": "Cost is required"
       }
     }
     ```
 
 ### Edit a Reward
 
-Update and return an existing reward.
+Updates and returns an existing Reward.
 
 * Require Authentication: true
 * Require proper authorization: Reward must belong to the current user
+
 * Request
-  * Method: put
-  * URL: 'rewards/:rewardId'
+  * Method: PUT
+  * URL: 'rewards/<reward_id>'
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -671,9 +695,9 @@ Update and return an existing reward.
     ```json
     {
       "type": "custom",
-      "name": "Eat Pizza",
+      "title": "Eat pizza",
       "description": "My new description",
-      "cost": 22,
+      "cost": 22
     }
     ```
 
@@ -686,13 +710,13 @@ Update and return an existing reward.
     ```json
     {
       "id": 1,
-      "userId": 1,
+      "user_id": 1,
       "type": "custom",
-      "name": "Eat Pizza",
+      "title": "Eat pizza",
       "description": "My new description",
       "cost": 20,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-22 20:39:36"
+      "created_at": "2021-11-19 20:39:36",
+      "updated_at": "2021-11-22 20:39:36"
     }
     ```
 
@@ -706,7 +730,10 @@ Update and return an existing reward.
     {
       "message": "Bad Request",
       "errors": {
-        "endDate": "endDate cannot come before startDate"
+        "type": "Type is required",
+        "title": "Title is required",
+        "description": "Description is required",
+        "cost": "Cost is required"
       }
     }
     ```
@@ -725,13 +752,14 @@ Update and return an existing reward.
 
 ### Delete a Reward
 
-Delete an existing reward.
+Deletes an existing reward.
 
 * Require Authentication: true
 * Require proper authorization: Reward must belong to the current user
+
 * Request
-  * Method: delete
-  * URL: '/rewards/:rewardId'
+  * Method: DELETE
+  * URL: '/rewards/<reward_id>'
   * Body: none
 
 * Successful Response
@@ -762,7 +790,10 @@ Delete an existing reward.
 
 ### Get all Equipment available for purchase for the Current User
 
+Returns all Equipment that a user can buy from the shop.
+
 * Require Authentication: true
+
 * Request
   * Method: GET
   * URL: '/equipment'
@@ -792,7 +823,10 @@ Delete an existing reward.
 
 ### Get all of the Current User's Equipment
 
+Returns all of the user's owned equipment.
+
 * Require Authentication: true
+
 * Request
   * Method: GET
   * URL: '/equipment/current'
@@ -822,7 +856,10 @@ Delete an existing reward.
 
 ### Buy or collect a piece of Equipment
 
+Adds a piece of Equipment to the user's inventory and returns it.
+
 * Require Authentication: true
+
 * Request
   * Method: POST
   * URL: '/equipment/current'
@@ -854,9 +891,12 @@ Delete an existing reward.
 
 ### Rename a piece of Equipment
 
+Renames a piece of Equipment specified by id and returns it.
+
 * Require Authentication: true
+
 * Request
-  * Method: PUT/PATCH
+  * Method: PATCH
   * URL: '/equipment/<equipment_id>'
   * Body:
 
@@ -880,6 +920,6 @@ Delete an existing reward.
       "name": "The Throngler",
       "description": "The best sword ever.",
       "cost": 100,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36"
+      "created_at": "2021-11-19 20:39:36",
+      "updated_at": "2021-11-19 20:39:36"
     }
