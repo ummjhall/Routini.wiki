@@ -37,113 +37,6 @@ correct role(s) or permission(s).
     }
     ```
 
-### Get the Current User
-
-Returns the information about the user that is logged in.
-
-* Require Authentication: true
-
-* Request
-  * Method: GET
-  * URL: '/session'
-  * Body: none
-
-* Successful Response when there is a logged-in user
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "user": {
-        "id": 1,
-        "first_name": "John",
-        "last_name": "Smith",
-        "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
-      }
-    }
-    ```
-
-* Successful Response when there is no logged-in user
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "user": null
-    }
-    ```
-
-### Log In a User
-
-Logs in a user with valid credentials and returns the user's information.
-
-* Require Authentication: false
-
-* Request
-  * Method: POST
-  * URL: '/session'
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "credential": "john.smith@gmail.com",
-      "password": "secret password"
-    }
-    ```
-
-* Successful Response
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "user": {
-        "id": 1,
-        "first_name": "John",
-        "last_name": "Smith",
-        "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
-      }
-    }
-    ```
-
-* Error Response: Invalid credentials
-  * Status Code: 401
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "message": "Invalid credentials"
-    }
-    ```
-
-* Error response: Body validation errors
-  * Status Code: 400
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "message": "Bad Request",
-      "errors": {
-        "credential": "Email or username is required",
-        "password": "Password is required"
-      }
-    }
-    ```
-
 ### Sign Up a User
 
 Creates a new user, logs them in as the current user, and returns the user's information.
@@ -230,6 +123,138 @@ Creates a new user, logs them in as the current user, and returns the user's inf
         "first_name": "First name is required",
         "last_name": "Last name is required"
       }
+    }
+    ```
+
+### Log In a User
+
+Logs in a user with valid credentials and returns the user's information.
+
+* Require Authentication: false
+
+* Request
+  * Method: POST
+  * URL: '/session'
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "credential": "john.smith@gmail.com",
+      "password": "secret password"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "user": {
+        "id": 1,
+        "first_name": "John",
+        "last_name": "Smith",
+        "email": "john.smith@gmail.com",
+        "username": "JohnSmith"
+      }
+    }
+    ```
+
+* Error Response: Invalid credentials
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Invalid credentials"
+    }
+    ```
+
+* Error response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Bad Request",
+      "errors": {
+        "credential": "Email or username is required",
+        "password": "Password is required"
+      }
+    }
+    ```
+
+### Log Out the Current User
+
+Logs out the user.
+
+* Require Authentication: true
+
+* Request
+  * Method: DELETE
+  * URL: '/session'
+  * Headers:
+    * Content-Type: application/json
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Success"
+    }
+    ```
+
+### Get the Current User
+
+Returns the information about the user that is logged in.
+
+* Require Authentication: true
+
+* Request
+  * Method: GET
+  * URL: '/session'
+  * Body: none
+
+* Successful Response when there is a logged-in user
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "user": {
+        "id": 1,
+        "first_name": "John",
+        "last_name": "Smith",
+        "email": "john.smith@gmail.com",
+        "username": "JohnSmith"
+      }
+    }
+    ```
+
+* Successful Response when there is no logged-in user
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "user": null
     }
     ```
 
