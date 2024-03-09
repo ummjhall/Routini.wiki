@@ -2,7 +2,7 @@
 
 ### All endpoints that require authentication
 
-All endpoints that require a current user to be logged in.
+All endpoints that require a user to be logged in.
 
 * Request: Endpoints that require authentication
 
@@ -20,7 +20,7 @@ All endpoints that require a current user to be logged in.
 
 ### All endpoints that require proper authorization
 
-All endpoints that require authentication and the current user does not have the
+All endpoints that require authentication and the user does not have the
 correct role(s) or permission(s).
 
 * Request: Endpoints that require proper authorization
@@ -39,7 +39,7 @@ correct role(s) or permission(s).
 
 ### Get the Current User
 
-Returns the information about the current user that is logged in.
+Returns the information about the user that is logged in.
 
 * Require Authentication: true
 
@@ -80,8 +80,7 @@ Returns the information about the current user that is logged in.
 
 ### Log In a User
 
-Logs in a current user with valid credentials and returns the current user's
-information.
+Logs in a user with valid credentials and returns the user's information.
 
 * Require Authentication: false
 
@@ -147,8 +146,7 @@ information.
 
 ### Sign Up a User
 
-Creates a new user, logs them in as the current user, and returns the current
-user's information.
+Creates a new user, logs them in as the current user, and returns the user's information.
 
 * Require Authentication: false
 
@@ -229,17 +227,17 @@ user's information.
       "errors": {
         "email": "Invalid email",
         "username": "Username is required",
-        "first_name": "First Name is required",
-        "last_name": "Last Name is required"
+        "first_name": "First name is required",
+        "last_name": "Last name is required"
       }
     }
     ```
 
 ## AVATARS
 
-### Get user's Avatar
+### Get the Current User's Avatar
 
-Returns the current user's avatar.
+Returns the user's Avatar.
 
 * Require Authentication: true
 
@@ -274,15 +272,27 @@ Returns the current user's avatar.
     }
     ```
 
-### Create user's Avatar
+* Error response: User does not currently have an Avatar
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
 
-Creates the current user's avatar.
+    ```json
+    {
+      "message": "Avatar couldn't be found"
+    }
+    ```
+
+### Create Avatar for the Current User
+
+Creates the user's Avatar.
 
 * Require Authentication: true
 
 * Request
-  * Method: GET
-  * URL: '/avatars'
+  * Method: POST
+  * URL: '/avatars/current'
   * Body:
 
     ```json
@@ -319,11 +329,146 @@ Creates the current user's avatar.
     }
     ```
 
+* Error response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Bad Request",
+      "errors": {
+        "name": "Name required"
+      }
+    }
+    ```
+
+### Edit the Current User's Avatar
+
+Edits the Avatar's name/bio;
+Updates level, health, exp, gold, and gems;
+Equips or unequips a piece of Equipment
+
+* Require Authentication: true
+
+* Request
+  * Method: PATCH
+  * URL: '/avatars/current'
+  * Body:
+
+    ```json
+    {
+      "name": "Updated Name",
+      "bio": "Updated bio",
+      "level": 1,
+      "health": 50,
+      "exp": 100,
+      "gold": 100,
+      "gems": 0,
+      "head_equip_id": 7,
+      "main_equip_id": 23,
+      "armor_equip_id": null,
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "user_id": 1,
+      "name": "Updated Name",
+      "bio": "Updated bio",
+      "level": 1,
+      "health": 50,
+      "exp": 100,
+      "gold": 100,
+      "gems": 0,
+      "head_equip_id": 7,
+      "main_equip_id": 23,
+      "armor_equip_id": null,
+      "created_at": "2021-11-19 20:39:36",
+      "updated_at": "2021-11-19 20:39:36"
+    }
+    ```
+
+* Error response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Bad Request",
+      "errors": {
+        "name": "Name required",
+        "level": "Level required",
+        "health": "Health required",
+        "exp": "Exp required",
+        "gold": "Gold required",
+        "gems": "Gems required",
+      }
+    }
+    ```
+
+* Error response: User does not currently have an Avatar
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Avatar couldn't be found"
+    }
+    ```
+
+### Delete the Current User's Avatar
+
+Deletes the user's Avatar.
+
+* Require Authentication: true
+
+* Request
+  * Method: DELETE
+  * URL: '/avatars/current'
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted"
+    }
+    ```
+
+* Error response: User does not currently have an Avatar
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Avatar couldn't be found"
+    }
+    ```
+
 ## TASKS
 
 ### Get all Tasks of the Current User
 
-Returns all the tasks written by the current user.
+Returns all the Tasks created by the user.
 
 * Require Authentication: true
 
@@ -358,60 +503,15 @@ Returns all the tasks written by the current user.
     }
     ```
 
-### Get Task by id
+### Create a Task for the Current User
 
-Returns details of a Task.
-
-* Require Authentication: false
-
-* Request
-  * Method: GET
-  * URL: '/tasks/<task_id>'
-  * Body: none
-
-* Successful Response
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "id": 1,
-      "user_id": 1,
-      "title": "Name",
-      "type": "habits",
-      "description": "wash the dishes",
-      "difficulty": 4,
-      "start_date": "2021-11-19 20:39:36",
-      "repeats_every": 7,
-      "due_date": "2021-11-20 20:39:36",
-      "created_at": "2021-11-19 20:39:36",
-      "updated_at": "2021-11-19 20:39:36"
-    }
-    ```
-
-* Error response: Couldn't find a Task with the specified id
-  * Status Code: 404
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "message": "Task couldn't be found"
-    }
-    ```
-
-### Create a Task for a user based on the user's id
-
-Creates and returns a new task for a user specified by id.
+Creates and returns a new Task for the user.
 
 * Require Authentication: true
 
 * Request
   * Method: POST
-  * URL: '/tasks'
+  * URL: '/tasks/current'
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -469,9 +569,9 @@ Creates and returns a new task for a user specified by id.
     }
     ```
 
-### Edit a Task
+### Edit a Task belonging to the Current User
 
-Updates and returns an existing Task.
+Updates and returns a user's existing Task.
 
 * Require Authentication: true
 * Require proper authorization: Task must belong to the current user
@@ -547,9 +647,9 @@ Updates and returns an existing Task.
     }
     ```
 
-### Delete a Task
+### Delete a Task belonging to the Current User
 
-Deletes an existing task.
+Deletes a user's existing Task.
 
 * Require Authentication: true
 * Require proper authorization: Task must belong to the current user
@@ -587,13 +687,13 @@ Deletes an existing task.
 
 ### Get all of the Current User's Rewards
 
-Returns all Rewards that the current user has made.
+Returns all Rewards the user has created.
 
 * Require Authentication: true
 
 * Request
   * Method: GET
-  * URL: '/rewards'
+  * URL: '/rewards/current'
   * Body: none
 
 * Successful Response
@@ -619,15 +719,15 @@ Returns all Rewards that the current user has made.
     }
     ```
 
-### Create a Reward
+### Create a Reward for the Current User
 
-Creates and returns a new Reward.
+Creates and returns a new Reward for the user.
 
 * Require Authentication: true
 
 * Request
   * Method: POST
-  * URL: '/rewards'
+  * URL: '/rewards/current'
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -678,9 +778,9 @@ Creates and returns a new Reward.
     }
     ```
 
-### Edit a Reward
+### Edit a Reward belonging to the Current User
 
-Updates and returns an existing Reward.
+Updates and returns a user's existing Reward.
 
 * Require Authentication: true
 * Require proper authorization: Reward must belong to the current user
@@ -750,9 +850,9 @@ Updates and returns an existing Reward.
     }
     ```
 
-### Delete a Reward
+### Delete a Reward belonging to the Current User
 
-Deletes an existing reward.
+Deletes a user's existing Reward.
 
 * Require Authentication: true
 * Require proper authorization: Reward must belong to the current user
@@ -790,13 +890,13 @@ Deletes an existing reward.
 
 ### Get all Equipment available for purchase for the Current User
 
-Returns all Equipment that a user can buy from the shop.
+Returns all Equipment the user can buy from the shop.
 
 * Require Authentication: true
 
 * Request
   * Method: GET
-  * URL: '/equipment'
+  * URL: '/equipment/current/shop'
   * Body: none
 
 * Successful Response
@@ -823,7 +923,7 @@ Returns all Equipment that a user can buy from the shop.
 
 ### Get all of the Current User's Equipment
 
-Returns all of the user's owned equipment.
+Returns all of the user's owned Equipment.
 
 * Require Authentication: true
 
@@ -854,7 +954,7 @@ Returns all of the user's owned equipment.
     }
     ```
 
-### Buy or collect a piece of Equipment
+### Buy or collect a piece of Equipment for the Current User
 
 Adds a piece of Equipment to the user's inventory and returns it.
 
@@ -889,14 +989,50 @@ Adds a piece of Equipment to the user's inventory and returns it.
     }
     ```
 
-### Rename a piece of Equipment
+* Error response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
 
-Renames a piece of Equipment specified by id and returns it.
+    ```json
+    {
+      "equipment_id": "Equipmend id required"
+    }
+    ```
+
+* Error response: User already owns specified Equipment
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Equipment already owned"
+    }
+    ```
+
+* Error response: Couldn't find Equipment with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Equipment couldn't be found"
+    }
+    ```
+
+### Rename a piece of Equipment belonging to the Current User
+
+Renames the user's piece of Equipment specified by id and returns it.
 
 * Require Authentication: true
 
 * Request
-  * Method: PATCH
+  * Method: PUT
   * URL: '/equipment/<equipment_id>'
   * Body:
 
@@ -923,3 +1059,28 @@ Renames a piece of Equipment specified by id and returns it.
       "created_at": "2021-11-19 20:39:36",
       "updated_at": "2021-11-19 20:39:36"
     }
+
+* Error response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "equipment_id": "Equipment id required",
+      "equipment_nickname": "Nickname required"
+    }
+    ```
+
+* Error response: User doesn't own specified Equipment
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Equipment unowned"
+    }
+    ```
