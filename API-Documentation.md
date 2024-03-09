@@ -311,7 +311,7 @@ Returns the user's Avatar.
 
 ### Create Avatar for the Current User
 
-Creates the user's Avatar.
+Creates and returns the user's Avatar.
 
 * Require Authentication: true
 
