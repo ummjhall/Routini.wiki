@@ -1,6 +1,6 @@
 <img width="758" alt="schema" src="https://github.com/ummjhall/Routini/assets/131756569/deeac79a-9a80-4d87-978f-66ae709a0ed9">
 
-### Table users {  
+### users
   id int [pk, increment]  
   first_name varchar  
   last_name varchar  
@@ -9,9 +9,8 @@
   password varchar  
   created_at datetime  
   updated_at datetime  
-}  
 
-### Table avatars {  
+### avatars
   id int [pk, increment]  
   user_id int  
   name varchar  
@@ -26,9 +25,8 @@
   equip_armor_id id  
   created_at datetime  
   updated_at datetime  
-}  
 
-### Table tasks {  
+### tasks
   id int [pk, increment]  
   user_id int  
   title varchar  
@@ -40,18 +38,16 @@
   due_date date  
   created_at datetime  
   updated_at datetime  
-}  
 
-### Table avatars_equipment {  
+### avatars_equipment
   id int [pk, increment]  
   avatar_id int  
   equipment_id int  
   equipment_nickname varchar  
   created_at datetime  
   updated_at datetime  
-}  
 
-### Table equipment {  
+### equipment
   id int [pk, increment]  
   type varchar  
   name varchar  
@@ -59,9 +55,8 @@
   cost int  
   created_at datetime  
   updated_at datetime  
-}  
 
-### Table rewards {  
+### rewards
   id int [pk, increment]  
   user_id int  
   type varchar  
@@ -70,16 +65,14 @@
   cost int  
   created_at datetime  
   updated_at datetime  
-}  
 
-### Table images {  
+### images
   id int [pk, increment]  
   url varchar  
   imageable_id int  
   imageable_type varchar  
   created_at datetime  
   updated_at datetime  
-}  
 
 Ref: "users"."id" - "avatars"."user_id"  
 Ref: "users"."id" < "tasks"."user_id"  
