@@ -291,9 +291,9 @@ Returns the user's Avatar.
       "equip_head_id": 3,
       "equip_main_id": 2,
       "equip_armor_id": 1,
+      "image_url": "image url",
       "created_at": "2021-11-19 20:39:36",
-      "updated_at": "2021-11-19 20:39:36",
-      "avatar_image": "image url"
+      "updated_at": "2021-11-19 20:39:36"
     }
     ```
 
@@ -337,6 +337,8 @@ Creates and returns the user's Avatar.
     {
       "Avatar": [
         {
+          "id": 1,
+          "user_id": 1,
           "name": "Nmilin",
           "bio": "About Me",
           "level": 0,
@@ -347,6 +349,7 @@ Creates and returns the user's Avatar.
           "equip_head_id": null,
           "equip_main_id": null,
           "equip_armor_id": null,
+          "image_url": "image url",
           "created_at": "2021-11-19 20:39:36",
           "updated_at": "2021-11-19 20:39:36"
         }
@@ -391,9 +394,9 @@ Equips or unequips a piece of Equipment
       "exp": 100,
       "gold": 100,
       "gems": 0,
-      "head_equip_id": 7,
-      "main_equip_id": 23,
-      "armor_equip_id": null,
+      "equip_head_id": 7,
+      "equip_main_id": 23,
+      "equip_head_id": null,
     }
     ```
 
@@ -414,9 +417,10 @@ Equips or unequips a piece of Equipment
       "exp": 100,
       "gold": 100,
       "gems": 0,
-      "head_equip_id": 7,
-      "main_equip_id": 23,
-      "armor_equip_id": null,
+      "equip_head_id": 7,
+      "equip_main_id": 23,
+      "equip_armor_id": null,
+      "image_url": "image url",
       "created_at": "2021-11-19 20:39:36",
       "updated_at": "2021-11-19 20:39:36"
     }
