@@ -254,7 +254,7 @@ Returns the information about the user that is logged in.
 
     ```json
     {
-      "user": null
+      "user": None
     }
     ```
 
@@ -344,9 +344,9 @@ Creates the user's Avatar.
           "exp": 0,
           "gold": 0,
           "gems": 0,
-          "equip_head_id": null,
-          "equip_main_id": null,
-          "equip_armor_id": null,
+          "equip_head_id": None,
+          "equip_main_id": None,
+          "equip_armor_id": None,
           "created_at": "2021-11-19 20:39:36",
           "updated_at": "2021-11-19 20:39:36"
         }
@@ -393,7 +393,7 @@ Equips or unequips a piece of Equipment
       "gems": 0,
       "head_equip_id": 7,
       "main_equip_id": 23,
-      "armor_equip_id": null,
+      "armor_equip_id": None,
     }
     ```
 
@@ -416,7 +416,7 @@ Equips or unequips a piece of Equipment
       "gems": 0,
       "head_equip_id": 7,
       "main_equip_id": 23,
-      "armor_equip_id": null,
+      "armor_equip_id": None,
       "created_at": "2021-11-19 20:39:36",
       "updated_at": "2021-11-19 20:39:36"
     }
