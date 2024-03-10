@@ -935,6 +935,7 @@ Returns all Equipment the user can buy from the shop.
       "Equipment": [
         {
           "id": 1,
+          "user_id": 1,
           "type": "weapon",
           "name": "Sword of Destiny",
           "description": "The best sword ever.",
@@ -969,6 +970,7 @@ Returns all of the user's owned Equipment.
       "Equipment": [
         {
           "id": 1,
+          "user_id": 1,
           "type": "weapon",
           "name": "Sword of Destiny",
           "description": "The best sword ever.",
@@ -1007,6 +1009,7 @@ Adds a piece of Equipment to the user's inventory and returns it.
     ```json
     {
       "id": 1,
+      "user_id": 1,
       "type": "weapon",
       "name": "Sword of Destiny",
       "description": "The best sword ever.",
@@ -1080,6 +1083,7 @@ Renames the user's piece of Equipment specified by id and returns it.
     ```json
     {
       "id": 1,
+      "user_id": 1,
       "type": "weapon",
       "name": "The Throngler",
       "description": "The best sword ever.",
