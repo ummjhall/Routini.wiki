@@ -943,6 +943,7 @@ Returns all Equipment the user can buy from the shop.
           "name": "Sword of Destiny",
           "description": "The best sword ever.",
           "cost": 100,
+          "image_url": "image url",
           "created_at": "2021-11-19 20:39:36",
           "updated_at": "2021-11-19 20:39:36"
         }
@@ -976,6 +977,7 @@ Returns all of the user's owned Equipment.
           "name": "Sword of Destiny",
           "description": "The best sword ever.",
           "cost": 100,
+          "image_url": "image url",
           "created_at": "2021-11-19 20:39:36",
           "updated_at": "2021-11-19 20:39:36"
         }
@@ -1013,6 +1015,7 @@ Adds a piece of Equipment to the user's inventory and returns it.
       "name": "Sword of Destiny",
       "description": "The best sword ever.",
       "cost": 100,
+      "image_url": "image url",
       "created_at": "2021-11-19 20:39:36",
       "updated_at": "2021-11-19 20:39:36"
     }
@@ -1085,6 +1088,7 @@ Renames the user's piece of Equipment specified by id and returns it.
       "name": "The Throngler",
       "description": "The best sword ever.",
       "cost": 100,
+      "image_url": "image url",
       "created_at": "2021-11-19 20:39:36",
       "updated_at": "2021-11-19 20:39:36"
     }
