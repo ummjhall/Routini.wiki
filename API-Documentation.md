@@ -1061,6 +1061,7 @@ Adds a piece of Equipment to the user's inventory and returns it.
 Renames the user's piece of Equipment specified by id and returns it.
 
 * Require Authentication: true
+* Require proper authorization: Equipment must belong to the current user
 
 * Request
   * Method: PUT
