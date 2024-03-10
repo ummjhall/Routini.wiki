@@ -591,7 +591,6 @@ Creates and returns a new Task for the user.
       "errors": {
         "title": "Task name is required",
         "type": "Task type is required",
-        "description": "Task description is required",
         "difficulty": "Difficulty is required",
         "start_date": "Task start date is required"
       }
@@ -657,7 +656,6 @@ Updates and returns a user's existing Task.
       "errors": {
         "title": "Task name is required",
         "type": "Task type is required",
-        "description": "Task description is required",
         "difficulty": "Difficulty is required",
         "start_date": "Task start date is required"
       }
@@ -860,7 +858,6 @@ Updates and returns a user's existing Reward.
       "errors": {
         "type": "Type is required",
         "title": "Title is required",
-        "description": "Description is required",
         "cost": "Cost is required"
       }
     }
