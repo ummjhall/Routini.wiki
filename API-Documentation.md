@@ -1118,3 +1118,15 @@ Renames the user's piece of Equipment specified by id and returns it.
       "message": "Equipment unowned"
     }
     ```
+
+* Error response: Couldn't find Equipment with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Equipment couldn't be found"
+    }
+    ```
