@@ -497,7 +497,7 @@ Deletes the user's Avatar.
 
 ### Get all Tasks of the Current User
 
-Returns all the Tasks created by the user.
+Returns all Tasks created by the user.
 
 * Require Authentication: true
 
@@ -716,7 +716,7 @@ Deletes a user's existing Task.
 
 ### Get all of the Current User's Rewards
 
-Returns all Rewards the user has created.
+Returns all Rewards created by the user.
 
 * Require Authentication: true
 
