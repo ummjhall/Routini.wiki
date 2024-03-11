@@ -1,78 +1,78 @@
-<img width="758" alt="schema" src="https://github.com/ummjhall/Routini/assets/131756569/deeac79a-9a80-4d87-978f-66ae709a0ed9">
+<img width="600" alt="schema" src="https://github.com/ummjhall/Routini/assets/131756569/126090b3-d803-470c-a742-6910eeab769c">
 
 ### users
   id int [pk, increment]  
   first_name varchar  
   last_name varchar  
-  email varchar  
-  username varchar  
-  password varchar  
-  created_at datetime  
-  updated_at datetime  
+  email varchar [not null, unique]  
+  username varchar [not null, unique]  
+  password varchar [not null]  
+  created_at date  
+  updated_at date  
 
 ### avatars
   id int [pk, increment]  
-  user_id int  
-  name varchar  
+  user_id int [not null, unique]  
+  name varchar [not null]  
   bio text  
-  level int  
-  health int  
-  exp int  
-  gold int  
-  gems int  
+  level int [not null]  
+  health int [not null]  
+  exp int [not null]  
+  gold int [not null]  
+  gems int [not null]  
   equip_head_id id  
   equip_main_id id  
   equip_armor_id id  
-  created_at datetime  
-  updated_at datetime  
+  created_at date  
+  updated_at date  
 
 ### tasks
   id int [pk, increment]  
-  user_id int  
-  title varchar  
-  type varchar  
+  user_id int [not null]  
+  type varchar [not null]  
+  title varchar [not null]  
   description text  
-  difficulty int  
+  difficulty int [not null]  
   start_date date  
   repeats_every int  
   due_date date  
-  created_at datetime  
-  updated_at datetime  
+  created_at date  
+  updated_at date  
 
 ### avatars_equipment
   id int [pk, increment]  
-  avatar_id int  
-  equipment_id int  
+  avatar_id int [not null]  
+  equipment_id int [not null]  
   equipment_nickname varchar  
-  created_at datetime  
-  updated_at datetime  
+  created_at date  
+  updated_at date  
 
 ### equipment
   id int [pk, increment]  
-  type varchar  
-  name varchar  
-  description varchar  
-  cost int  
-  created_at datetime  
-  updated_at datetime  
+  type varchar [not null]  
+  name varchar [not null]  
+  description varchar [not null]  
+  cost int [not null]  
+  created_at date  
+  updated_at date  
 
 ### rewards
   id int [pk, increment]  
-  user_id int  
-  type varchar  
-  title varchar  
+  user_id int [not null]  
+  type varchar [not null]  
+  title varchar [not null]  
   description varchar  
-  cost int  
-  created_at datetime  
-  updated_at datetime  
+  cost int [not null]  
+  created_at date  
+  updated_at date  
 
 ### images
   id int [pk, increment]  
-  url varchar  
-  imageable_id int  
-  imageable_type varchar  
-  created_at datetime  
-  updated_at datetime  
+  url varchar [not null]  
+  imageable_id int [not null]  
+  imageable_type varchar [not null]  
+  created_at date  
+  updated_at date  
 
 Ref: "users"."id" - "avatars"."user_id"  
 Ref: "users"."id" < "tasks"."user_id"  
