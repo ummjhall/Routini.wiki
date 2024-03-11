@@ -1132,3 +1132,50 @@ Renames the user's piece of Equipment specified by id and returns it.
       "message": "Equipment couldn't be found"
     }
     ```
+
+### Remove a piece of Equipment from the Current User's inventory
+
+Deletes a piece of owned Equipment from the user's inventory.
+
+* Require Authentication: true
+
+* Request
+  * Method: DELETE
+  * URL: '/equipment/<equipment_id>'
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted"
+    }
+    ```
+
+* Error response: User doesn't own specified Equipment
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Equipment unowned"
+    }
+    ```
+
+* Error response: Couldn't find Equipment with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Equipment couldn't be found"
+    }
+    ```
