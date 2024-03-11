@@ -367,7 +367,7 @@ Creates and returns the user's Avatar.
     {
       "message": "Bad Request",
       "errors": {
-        "name": "Name required"
+        "name": "Name is required"
       }
     }
     ```
@@ -396,7 +396,7 @@ Equips or unequips a piece of Equipment
       "gems": 0,
       "equip_head_id": 7,
       "equip_main_id": 23,
-      "equip_head_id": null,
+      "equip_head_id": null
     }
     ```
 
@@ -436,12 +436,12 @@ Equips or unequips a piece of Equipment
     {
       "message": "Bad Request",
       "errors": {
-        "name": "Name required",
-        "level": "Level required",
-        "health": "Health required",
-        "exp": "Exp required",
-        "gold": "Gold required",
-        "gems": "Gems required",
+        "name": "Name is required",
+        "level": "Level is required",
+        "health": "Health is required",
+        "exp": "Exp is required",
+        "gold": "Gold is required",
+        "gems": "Gems is required"
       }
     }
     ```
@@ -518,8 +518,8 @@ Returns all Tasks created by the user.
         {
           "id": 1,
           "user_id": 1,
-          "title": "Name",
           "type": "habits",
+          "title": "Name",
           "description": "wash the dishes",
           "difficulty": 4,
           "start_date": "2021-11-19 20:39:36",
@@ -547,8 +547,8 @@ Creates and returns a new Task for the user.
 
     ```json
     {
-      "title": "Name",
       "type": "habits",
+      "title": "Name",
       "description": "wash the dishes",
       "difficulty": 4,
       "start_date": "2021-11-19 20:39:36",
@@ -567,8 +567,8 @@ Creates and returns a new Task for the user.
     {
       "id": 1,
       "user_id": 1,
-      "title": "Name",
       "type": "habits",
+      "title": "Name",
       "description": "wash the dishes",
       "difficulty": 4,
       "start_date": "2021-11-19 20:39:36",
@@ -589,8 +589,8 @@ Creates and returns a new Task for the user.
     {
       "message": "Bad Request",
       "errors": {
-        "title": "Task name is required",
         "type": "Task type is required",
+        "title": "Task name is required",
         "difficulty": "Difficulty is required",
         "start_date": "Task start date is required"
       }
@@ -613,8 +613,8 @@ Updates and returns a user's existing Task.
 
     ```json
     {
-      "title": "Name",
       "type": "habits",
+      "title": "Name",
       "description": "wash the dishes",
       "difficulty": 4,
       "start_date": "2021-11-19 20:39:36",
@@ -632,8 +632,8 @@ Updates and returns a user's existing Task.
     {
       "id": 1,
       "user_id": 1,
-      "title": "Name",
       "type": "habits",
+      "title": "Name",
       "description": "wash the dishes",
       "difficulty": 4,
       "start_date": "2021-11-19 20:39:36",
@@ -654,8 +654,8 @@ Updates and returns a user's existing Task.
     {
       "message": "Bad Request",
       "errors": {
-        "title": "Task name is required",
         "type": "Task type is required",
+        "title": "Task name is required",
         "difficulty": "Difficulty is required",
         "start_date": "Task start date is required"
       }
@@ -935,7 +935,6 @@ Returns all Equipment the user can buy from the shop.
       "Equipment": [
         {
           "id": 1,
-          "user_id": 1,
           "type": "weapon",
           "name": "Sword of Destiny",
           "description": "The best sword ever.",
@@ -973,6 +972,7 @@ Returns all of the user's owned Equipment.
           "user_id": 1,
           "type": "weapon",
           "name": "Sword of Destiny",
+          "nickname": "Slicer",
           "description": "The best sword ever.",
           "cost": 100,
           "image_url": "image url",
@@ -1012,6 +1012,7 @@ Adds a piece of Equipment to the user's inventory and returns it.
       "user_id": 1,
       "type": "weapon",
       "name": "Sword of Destiny",
+      "nickname": null,
       "description": "The best sword ever.",
       "cost": 100,
       "image_url": "image url",
@@ -1028,7 +1029,7 @@ Adds a piece of Equipment to the user's inventory and returns it.
 
     ```json
     {
-      "equipment_id": "Equipmend id required"
+      "equipment_id": "Equipment id is required"
     }
     ```
 
@@ -1061,7 +1062,6 @@ Adds a piece of Equipment to the user's inventory and returns it.
 Renames the user's piece of Equipment specified by id and returns it.
 
 * Require Authentication: true
-* Require proper authorization: Equipment must belong to the current user
 
 * Request
   * Method: PUT
@@ -1070,8 +1070,8 @@ Renames the user's piece of Equipment specified by id and returns it.
 
     ```json
     {
-      "equipment_id": 12,
-      "equipment_nickname": "The Throngler"
+      "equipment_id": 1,
+      "nickname": "The Throngler"
     }
     ```
 
@@ -1086,13 +1086,15 @@ Renames the user's piece of Equipment specified by id and returns it.
       "id": 1,
       "user_id": 1,
       "type": "weapon",
-      "name": "The Throngler",
+      "name": "Sword of Destiny",
+      "nickname": "The Throngler",
       "description": "The best sword ever.",
       "cost": 100,
       "image_url": "image url",
       "created_at": "2021-11-19 20:39:36",
       "updated_at": "2021-11-19 20:39:36"
     }
+    ```
 
 * Error response: Body validation errors
   * Status Code: 400
@@ -1102,8 +1104,8 @@ Renames the user's piece of Equipment specified by id and returns it.
 
     ```json
     {
-      "equipment_id": "Equipment id required",
-      "equipment_nickname": "Nickname required"
+      "equipment_id": "Equipment id is required",
+      "nickname": "Nickname is required"
     }
     ```
 
