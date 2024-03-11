@@ -335,25 +335,21 @@ Creates and returns the user's Avatar.
 
     ```json
     {
-      "Avatar": [
-        {
-          "id": 1,
-          "user_id": 1,
-          "name": "Nmilin",
-          "bio": "About Me",
-          "level": 0,
-          "health": 50,
-          "exp": 0,
-          "gold": 0,
-          "gems": 0,
-          "equip_head_id": null,
-          "equip_main_id": null,
-          "equip_armor_id": null,
-          "image_url": "image url",
-          "created_at": "2021-11-19 20:39:36",
-          "updated_at": "2021-11-19 20:39:36"
-        }
-      ]
+      "id": 1,
+      "user_id": 1,
+      "name": "Nmilin",
+      "bio": "About Me",
+      "level": 0,
+      "health": 50,
+      "exp": 0,
+      "gold": 0,
+      "gems": 0,
+      "equip_head_id": null,
+      "equip_main_id": null,
+      "equip_armor_id": null,
+      "image_url": "image url",
+      "created_at": "2021-11-19 20:39:36",
+      "updated_at": "2021-11-19 20:39:36"
     }
     ```
 
