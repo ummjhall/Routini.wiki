@@ -374,8 +374,8 @@ Creates and returns the user's Avatar.
 
 ### Edit the Current User's Avatar
 
-Edits the Avatar's name/bio;
-Updates level, health, exp, gold, and gems;
+Edits the Avatar's name/bio;  
+Updates level, health, exp, gold, and gems;  
 Equips or unequips a piece of Equipment
 
 * Require Authentication: true
