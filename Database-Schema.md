@@ -1,4 +1,4 @@
-<img width="600" alt="schema" src="https://github.com/ummjhall/Routini/assets/131756569/126090b3-d803-470c-a742-6910eeab769c">
+<img width="600" alt="schema" src="https://github.com/ummjhall/Routini/assets/131756569/5318ea5b-e14f-4620-b7fd-eb863d8066df">
 
 ### users
   id int [pk, increment]  
@@ -14,24 +14,24 @@
   id int [pk, increment]  
   user_id int [not null, unique]  
   name varchar [not null]  
-  bio text  
+  bio varchar  
   level int [not null]  
   health int [not null]  
   exp int [not null]  
   gold int [not null]  
   gems int [not null]  
-  equip_head_id id  
-  equip_main_id id  
-  equip_armor_id id  
+  equip_head_id int  
+  equip_main_id int  
+  equip_armor_id int  
   created_at date  
   updated_at date  
 
 ### tasks
   id int [pk, increment]  
   user_id int [not null]  
-  type varchar [not null]  
+  type enum [not null]  
   title varchar [not null]  
-  description text  
+  description varchar  
   difficulty int [not null]  
   start_date date  
   repeats_every int  
@@ -49,7 +49,7 @@
 
 ### equipment
   id int [pk, increment]  
-  type varchar [not null]  
+  type enum [not null]  
   name varchar [not null]  
   description varchar [not null]  
   cost int [not null]  
@@ -59,7 +59,6 @@
 ### rewards
   id int [pk, increment]  
   user_id int [not null]  
-  type varchar [not null]  
   title varchar [not null]  
   description varchar  
   cost int [not null]  
@@ -69,8 +68,8 @@
 ### images
   id int [pk, increment]  
   url varchar [not null]  
+  imageable_type enum [not null]  
   imageable_id int [not null]  
-  imageable_type varchar [not null]  
   created_at date  
   updated_at date  
 
