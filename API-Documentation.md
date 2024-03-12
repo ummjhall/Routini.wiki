@@ -514,7 +514,7 @@ Returns all Tasks created by the user.
         {
           "id": 1,
           "user_id": 1,
-          "type": "habits",
+          "type": "habit",
           "title": "Name",
           "description": "wash the dishes",
           "difficulty": 4,
@@ -543,7 +543,7 @@ Creates and returns a new Task for the user.
 
     ```json
     {
-      "type": "habits",
+      "type": "habit",
       "title": "Name",
       "description": "wash the dishes",
       "difficulty": 4,
@@ -563,7 +563,7 @@ Creates and returns a new Task for the user.
     {
       "id": 1,
       "user_id": 1,
-      "type": "habits",
+      "type": "habit",
       "title": "Name",
       "description": "wash the dishes",
       "difficulty": 4,
@@ -609,7 +609,7 @@ Updates and returns a user's existing Task.
 
     ```json
     {
-      "type": "habits",
+      "type": "habit",
       "title": "Name",
       "description": "wash the dishes",
       "difficulty": 4,
@@ -628,7 +628,7 @@ Updates and returns a user's existing Task.
     {
       "id": 1,
       "user_id": 1,
-      "type": "habits",
+      "type": "habit",
       "title": "Name",
       "description": "wash the dishes",
       "difficulty": 4,
@@ -931,7 +931,7 @@ Returns all Equipment the user can buy from the shop.
       "Equipment": [
         {
           "id": 1,
-          "type": "weapon",
+          "type": "main",
           "name": "Sword of Destiny",
           "description": "The best sword ever.",
           "cost": 100,
@@ -966,7 +966,7 @@ Returns all of the user's owned Equipment.
         {
           "id": 1,
           "user_id": 1,
-          "type": "weapon",
+          "type": "main",
           "name": "Sword of Destiny",
           "nickname": "Slicer",
           "description": "The best sword ever.",
@@ -1006,7 +1006,7 @@ Adds a piece of Equipment to the user's inventory and returns it.
     {
       "id": 1,
       "user_id": 1,
-      "type": "weapon",
+      "type": "main",
       "name": "Sword of Destiny",
       "nickname": null,
       "description": "The best sword ever.",
@@ -1081,7 +1081,7 @@ Renames the user's piece of Equipment specified by id and returns it.
     {
       "id": 1,
       "user_id": 1,
-      "type": "weapon",
+      "type": "main",
       "name": "Sword of Destiny",
       "nickname": "The Throngler",
       "description": "The best sword ever.",
