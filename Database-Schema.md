@@ -1,4 +1,4 @@
-<img width="600" alt="schema" src="https://github.com/ummjhall/Routini/assets/131756569/5318ea5b-e14f-4620-b7fd-eb863d8066df">
+<img width="600" alt="schema" src="https://github.com/ummjhall/Routini/assets/131756569/283e10ea-1b51-4012-939a-406d6736e8d4">
 
 ### users
   id int [pk, increment]  
@@ -59,6 +59,7 @@
 ### rewards
   id int [pk, increment]  
   user_id int [not null]  
+  type enum [not null]  
   title varchar [not null]  
   description varchar  
   cost int [not null]  
