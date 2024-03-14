@@ -1005,14 +1005,10 @@ Adds a piece of Equipment to the user's inventory and returns it.
 
     ```json
     {
-      "id": 1,
-      "user_id": 1,
-      "type": "main",
-      "name": "Sword of Destiny",
-      "nickname": null,
-      "description": "The best sword ever.",
-      "cost": 100,
-      "image_url": "image url",
+      "id": 4,
+      "avatar_id": 1,
+      "equipment_id": 1,
+      "equipment_nickname": null,
       "created_at": "2021-11-19 20:39:36",
       "updated_at": "2021-11-19 20:39:36"
     }
