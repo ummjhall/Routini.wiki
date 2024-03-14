@@ -988,14 +988,8 @@ Adds a piece of Equipment to the user's inventory and returns it.
 
 * Request
   * Method: POST
-  * URL: '/api/equipment/current'
-  * Body:
-
-    ```json
-    {
-      "equipment_id": 1
-    }
-    ```
+  * URL: '/api/equipment/current/<equipment_id>'
+  * Body: none  
 
 * Successful Response
   * Status Code: 201
