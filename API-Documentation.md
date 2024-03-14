@@ -1063,7 +1063,6 @@ Renames the user's piece of Equipment specified by id and returns it.
 
     ```json
     {
-      "equipment_id": 1,
       "nickname": "The Throngler"
     }
     ```
