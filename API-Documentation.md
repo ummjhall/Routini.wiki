@@ -1058,7 +1058,7 @@ Renames the user's piece of Equipment specified by id and returns it.
 
 * Request
   * Method: PUT
-  * URL: '/equipment/<equipment_id>'
+  * URL: '/equipment/current/<equipment_id>'
   * Body:
 
     ```json
