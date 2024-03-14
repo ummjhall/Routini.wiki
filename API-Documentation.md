@@ -1008,18 +1008,6 @@ Adds a piece of Equipment to the user's inventory and returns it.
     }
     ```
 
-* Error response: Body validation errors
-  * Status Code: 400
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "equipment_id": "Equipment id is required"
-    }
-    ```
-
 * Error response: User already owns specified Equipment
   * Status Code: 400
   * Headers:
