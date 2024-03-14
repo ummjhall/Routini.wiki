@@ -1128,7 +1128,7 @@ Deletes a piece of owned Equipment from the user's inventory.
 
 * Request
   * Method: DELETE
-  * URL: '/equipment/<equipment_id>'
+  * URL: '/equipment/current/<equipment_id>'
   * Body: none
 
 * Successful Response
