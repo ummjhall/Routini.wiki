@@ -614,7 +614,8 @@ Updates and returns a user's existing Task.
       "description": "wash the dishes",
       "difficulty": 4,
       "start_date": "2021-11-19 20:39:36",
-      "repeats_every": 7
+      "repeats_every": 7,
+      "due_date": "2021-11-22 20:39:36"
     }
     ```
 
