@@ -45,7 +45,7 @@ Creates a new user, logs them in as the current user, and returns the user's inf
 
 * Request
   * Method: POST
-  * URL: '/users'
+  * URL: '/api/auth/signup'
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -134,7 +134,7 @@ Logs in a user with valid credentials and returns the user's information.
 
 * Request
   * Method: POST
-  * URL: '/session'
+  * URL: '/api/auth/login'
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -200,7 +200,7 @@ Logs out the user.
 
 * Request
   * Method: DELETE
-  * URL: '/session'
+  * URL: '/api/auth/logout'
   * Headers:
     * Content-Type: application/json
   * Body: none
@@ -225,7 +225,7 @@ Returns the information about the user that is logged in.
 
 * Request
   * Method: GET
-  * URL: '/session'
+  * URL: '/api/auth/current'
   * Body: none
 
 * Successful Response when there is a logged-in user
@@ -268,7 +268,7 @@ Returns the user's Avatar.
 
 * Request
   * Method: GET
-  * URL: '/avatars/current'
+  * URL: '/api/avatars/current'
   * Body: none
 
 * Successful Response
@@ -317,7 +317,7 @@ Creates and returns the user's Avatar.
 
 * Request
   * Method: POST
-  * URL: '/avatars/current'
+  * URL: '/api/avatars/current'
   * Body:
 
     ```json
@@ -378,7 +378,7 @@ Equips or unequips a piece of Equipment
 
 * Request
   * Method: PATCH
-  * URL: '/avatars/current'
+  * URL: '/api/avatars/current'
   * Body:
 
     ```json
@@ -462,7 +462,7 @@ Deletes the user's Avatar.
 
 * Request
   * Method: DELETE
-  * URL: '/avatars/current'
+  * URL: '/api/avatars/current'
   * Body: none
 
 * Successful Response
@@ -499,7 +499,7 @@ Returns all Tasks created by the user.
 
 * Request
   * Method: GET
-  * URL: '/tasks/current'
+  * URL: '/api/tasks/current'
   * Body: none
 
 * Successful Response
@@ -536,7 +536,7 @@ Creates and returns a new Task for the user.
 
 * Request
   * Method: POST
-  * URL: '/tasks/current'
+  * URL: '/api/tasks/current'
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -602,7 +602,7 @@ Updates and returns a user's existing Task.
 
 * Request
   * Method: PUT
-  * URL: '/tasks/<task_id>'
+  * URL: '/api/tasks/current/<task_id>'
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -680,7 +680,7 @@ Deletes a user's existing Task.
 
 * Request
   * Method: DELETE
-  * URL: '/tasks/<task_id>'
+  * URL: '/api/tasks/current/<task_id>'
   * Body: none
 
 * Successful Response
@@ -717,7 +717,7 @@ Returns all Rewards created by the user.
 
 * Request
   * Method: GET
-  * URL: '/rewards/current'
+  * URL: '/api/rewards/current'
   * Body: none
 
 * Successful Response
@@ -751,7 +751,7 @@ Creates and returns a new Reward for the user.
 
 * Request
   * Method: POST
-  * URL: '/rewards/current'
+  * URL: '/api/rewards/current'
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -810,7 +810,7 @@ Updates and returns a user's existing Reward.
 
 * Request
   * Method: PUT
-  * URL: 'rewards/<reward_id>'
+  * URL: '/api/rewards/current/<reward_id>'
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -881,7 +881,7 @@ Deletes a user's existing Reward.
 
 * Request
   * Method: DELETE
-  * URL: '/rewards/<reward_id>'
+  * URL: '/api/rewards/current/<reward_id>'
   * Body: none
 
 * Successful Response
@@ -918,7 +918,7 @@ Returns all Equipment the user can buy from the shop.
 
 * Request
   * Method: GET
-  * URL: '/equipment/current/shop'
+  * URL: '/api/equipment/current/shop'
   * Body: none
 
 * Successful Response
@@ -952,7 +952,7 @@ Returns all of the user's owned Equipment.
 
 * Request
   * Method: GET
-  * URL: '/equipment/current'
+  * URL: '/api/equipment/current'
   * Body: none
 
 * Successful Response
@@ -988,7 +988,7 @@ Adds a piece of Equipment to the user's inventory and returns it.
 
 * Request
   * Method: POST
-  * URL: '/equipment/current'
+  * URL: '/api/equipment/current'
   * Body:
 
     ```json
@@ -1058,7 +1058,7 @@ Renames the user's piece of Equipment specified by id and returns it.
 
 * Request
   * Method: PUT
-  * URL: '/equipment/current/<equipment_id>'
+  * URL: '/api/equipment/current/<equipment_id>'
   * Body:
 
     ```json
@@ -1128,7 +1128,7 @@ Deletes a piece of owned Equipment from the user's inventory.
 
 * Request
   * Method: DELETE
-  * URL: '/equipment/current/<equipment_id>'
+  * URL: '/api/equipment/current/<equipment_id>'
   * Body: none
 
 * Successful Response
