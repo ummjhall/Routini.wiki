@@ -1096,7 +1096,6 @@ Renames the user's piece of Equipment specified by id and returns it.
 
     ```json
     {
-      "equipment_id": "Equipment id is required",
       "nickname": "Nickname is required"
     }
     ```
