@@ -182,14 +182,10 @@ Logs in a user with valid credentials and returns the user's information.
 
     ```json
     {
-      "message": "Bad request"
+      "message": "Bad Request",
       "errors": {
-        "email": [
-          "This field is required."
-        ],
-        "password": [
-          "This field is required."
-        ]
+        "credential": "Email or username is required",
+        "password": "Password is required"
       }
     }
     ```
