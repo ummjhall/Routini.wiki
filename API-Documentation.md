@@ -141,7 +141,7 @@ Logs in a user with valid credentials and returns the user's information.
 
     ```json
     {
-      "credential": "john.smith@gmail.com",
+      "email": "john.smith@gmail.com",
       "password": "secret password"
     }
     ```
