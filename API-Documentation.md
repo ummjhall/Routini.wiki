@@ -184,7 +184,7 @@ Logs in a user with valid credentials and returns the user's information.
     {
       "message": "Bad Request",
       "errors": {
-        "credential": "Email or username is required",
+        "email": "Email is required",
         "password": "Password is required"
       }
     }
