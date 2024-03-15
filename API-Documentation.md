@@ -392,7 +392,7 @@ Equips or unequips a piece of Equipment
       "gems": 0,
       "equip_head_id": 7,
       "equip_main_id": 23,
-      "equip_head_id": null
+      "equip_armor_id": null
     }
     ```
 
