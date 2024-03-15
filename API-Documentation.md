@@ -154,13 +154,11 @@ Logs in a user with valid credentials and returns the user's information.
 
     ```json
     {
-      "user": {
-        "id": 1,
-        "first_name": "John",
-        "last_name": "Smith",
-        "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
-      }
+      "id": 1,
+      "first_name": "John",
+      "last_name": "Smith",
+      "email": "john.smith@gmail.com",
+      "username": "JohnSmith"
     }
     ```
 
