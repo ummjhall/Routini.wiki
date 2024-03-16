@@ -86,7 +86,7 @@ Creates a new user, logs them in as the current user, and returns the user's inf
     {
       "message": "User already exists",
       "errors": {
-        "username": "User with that username already exists"
+        "username": "Username is already in use"
         "email": "Email address is already in use"
       }
     }
