@@ -124,7 +124,7 @@ Logs in a user with valid credentials and returns the user's information.
 
     ```json
     {
-      "email": "john.smith@gmail.com",
+      "credential": "john.smith@gmail.com",
       "password": "password"
     }
     ```
@@ -167,7 +167,7 @@ Logs in a user with valid credentials and returns the user's information.
     {
       "message": "Bad Request",
       "errors": {
-        "email": "Email is required",
+        "credential": "Username or email is required",
         "password": "Password is required"
       }
     }
