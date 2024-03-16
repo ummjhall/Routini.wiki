@@ -67,8 +67,6 @@ Creates a new user, logs them in as the current user, and returns the user's inf
     ```json
     {
       "id": 1,
-      "first_name": "John",
-      "last_name": "Smith",
       "email": "john.smith@gmail.com",
       "username": "JohnSmith"
     }
