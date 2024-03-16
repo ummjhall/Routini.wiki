@@ -898,13 +898,27 @@ Returns all Equipment the user can buy from the shop.
       "Equipment": [
         {
           "id": 1,
-          "type": "main",
-          "name": "Sword of Destiny",
-          "description": "The best sword ever.",
+          "type": "head",
+          "name": "helmet name",
+          "description": "The best helmet ever.",
           "cost": 100,
           "image_url": "image url",
-          "created_at": "2021-11-19 20:39:36",
-          "updated_at": "2021-11-19 20:39:36"
+        },
+        {
+          "id": 2,
+          "type": "main",
+          "name": "weapon name",
+          "description": "The best weapon ever.",
+          "cost": 100,
+          "image_url": "image url",
+        },
+        {
+          "id": 3,
+          "type": "armor",
+          "name": "armor name",
+          "description": "The best amor ever.",
+          "cost": 100,
+          "image_url": "image url",
         }
       ]
     }
