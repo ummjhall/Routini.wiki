@@ -822,12 +822,7 @@ Updates and returns a user's existing Reward.
 
     ```json
     {
-      "message": "Bad Request",
-      "errors": {
-        "type": "Type is required",
-        "title": "Title is required",
-        "cost": "Cost is required"
-      }
+      "message": "Bad Request"
     }
     ```
 
