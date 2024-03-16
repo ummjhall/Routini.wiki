@@ -219,7 +219,7 @@ Logs out the user.
 
 Returns the information about the user that is logged in.
 
-* Require Authentication: true
+* Require Authentication: false
 
 * Request
   * Method: GET
