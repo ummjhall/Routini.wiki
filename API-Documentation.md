@@ -187,8 +187,6 @@ Returns the information about the user that is logged in.
     ```json
     {
       "id": 1,
-      "first_name": "John",
-      "last_name": "Smith",
       "email": "john.smith@gmail.com",
       "username": "JohnSmith"
     }
