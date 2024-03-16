@@ -810,7 +810,7 @@ Updates and returns a user's existing Reward.
       "type": "custom",
       "title": "Eat pizza",
       "description": "My new description",
-      "cost": 20,
+      "cost": 22,
       "created_at": "2021-11-19 20:39:36",
       "updated_at": "2021-11-22 20:39:36"
     }
