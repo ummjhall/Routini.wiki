@@ -1012,6 +1012,18 @@ Adds a piece of Equipment to the user's inventory and returns it.
     }
     ```
 
+* Error response: User does not currently have an Avatar
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Avatar couldn't be found"
+    }
+    ```
+
 ### Rename a piece of Equipment belonging to the Current User
 
 Renames the user's piece of Equipment specified by id and returns it.
