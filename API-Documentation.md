@@ -104,8 +104,7 @@ Creates a new user, logs them in as the current user, and returns the user's inf
       "errors": {
         "email": "Invalid email",
         "username": "Username is required",
-        "first_name": "First name is required",
-        "last_name": "Last name is required"
+        "password": "Password is required"
       }
     }
     ```
