@@ -68,32 +68,15 @@ Creates a new user, logs them in as the current user, and returns the user's inf
 
     ```json
     {
-      "user": {
-        "id": 1,
-        "first_name": "John",
-        "last_name": "Smith",
-        "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
-      }
+      "id": 1,
+      "first_name": "John",
+      "last_name": "Smith",
+      "email": "john.smith@gmail.com",
+      "username": "JohnSmith"
     }
     ```
 
-* Error response: User already exists with the specified email
-  * Status Code: 500
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "message": "User already exists",
-      "errors": {
-        "email": "User with that email already exists"
-      }
-    }
-    ```
-
-* Error response: User already exists with the specified username
+* Error response: User already exists with the specified username or email
   * Status Code: 500
   * Headers:
     * Content-Type: application/json
@@ -104,6 +87,7 @@ Creates a new user, logs them in as the current user, and returns the user's inf
       "message": "User already exists",
       "errors": {
         "username": "User with that username already exists"
+        "email": "Email address is already in use"
       }
     }
     ```
@@ -190,6 +174,45 @@ Logs in a user with valid credentials and returns the user's information.
     }
     ```
 
+### Get the Current User
+
+Returns the information about the user that is logged in.
+
+* Require Authentication: false
+
+* Request
+  * Method: GET
+  * URL: '/api/auth/current'
+  * Body: none
+
+* Successful Response when there is a logged-in user
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "first_name": "John",
+      "last_name": "Smith",
+      "email": "john.smith@gmail.com",
+      "username": "JohnSmith"
+    }
+    ```
+
+* Successful Response when there is no logged-in user
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "user": null
+    }
+    ```
+
 ### Log Out the Current User
 
 Logs out the user.
@@ -212,47 +235,6 @@ Logs out the user.
     ```json
     {
       "message": "Success"
-    }
-    ```
-
-### Get the Current User
-
-Returns the information about the user that is logged in.
-
-* Require Authentication: false
-
-* Request
-  * Method: GET
-  * URL: '/api/auth/current'
-  * Body: none
-
-* Successful Response when there is a logged-in user
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "user": {
-        "id": 1,
-        "first_name": "John",
-        "last_name": "Smith",
-        "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
-      }
-    }
-    ```
-
-* Successful Response when there is no logged-in user
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "user": null
     }
     ```
 
