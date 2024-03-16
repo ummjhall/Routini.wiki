@@ -1,2 +1,2 @@
 2024
-Ramon Barros, Justin Hall, Nikola Milinovich
+Ramon Barros, Justin Hall, and Nikola Milinovich
