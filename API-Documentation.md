@@ -729,6 +729,7 @@ Creates and returns a new Reward for the user.
       "errors": {
         "type": "Type is required",
         "title": "Title is required",
+        "description": "Description is required",
         "cost": "Cost is required"
       }
     }
