@@ -56,12 +56,12 @@ Creates a new user, logs them in as the current user, and returns the user's inf
       "last_name": "Smith",
       "email": "john.smith@gmail.com",
       "username": "JohnSmith",
-      "password": "secret password"
+      "password": "password"
     }
     ```
 
 * Successful Response
-  * Status Code: 200
+  * Status Code: 201
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -125,7 +125,7 @@ Logs in a user with valid credentials and returns the user's information.
     ```json
     {
       "email": "john.smith@gmail.com",
-      "password": "secret password"
+      "password": "password"
     }
     ```
 
