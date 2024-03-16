@@ -393,26 +393,6 @@ Equips or unequips a piece of Equipment
     }
     ```
 
-* Error response: Body validation errors
-  * Status Code: 400
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "message": "Bad Request",
-      "errors": {
-        "name": "Name is required",
-        "level": "Level is required",
-        "health": "Health is required",
-        "exp": "Exp is required",
-        "gold": "Gold is required",
-        "gems": "Gems is required"
-      }
-    }
-    ```
-
 * Error response: User does not currently have an Avatar
   * Status Code: 404
   * Headers:
@@ -612,24 +592,6 @@ Updates and returns a user's existing Task.
     }
     ```
 
-* Error Response: Body validation errors
-  * Status Code: 400
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "message": "Bad Request",
-      "errors": {
-        "type": "Task type is required",
-        "title": "Task name is required",
-        "difficulty": "Difficulty is required",
-        "start_date": "Task start date is required"
-      }
-    }
-    ```
-
 * Error response: Couldn't find a Task with the specified id
   * Status Code: 404
   * Headers:
@@ -811,18 +773,6 @@ Updates and returns a user's existing Reward.
       "cost": 22,
       "created_at": "2021-11-19 20:39:36",
       "updated_at": "2021-11-22 20:39:36"
-    }
-    ```
-
-* Error response: Body validation errors
-  * Status Code: 400
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "message": "Bad Request"
     }
     ```
 
@@ -1055,18 +1005,6 @@ Renames the user's piece of Equipment specified by id and returns it.
       "equipment_nickname": "The Throngler",
       "created_at": "2021-11-19 20:39:36",
       "updated_at": "2021-11-19 20:39:36"
-    }
-    ```
-
-* Error response: Body validation errors
-  * Status Code: 400
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "nickname": "Nickname is required"
     }
     ```
 
