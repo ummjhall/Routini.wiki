@@ -735,6 +735,18 @@ Creates and returns a new Reward for the user.
     }
     ```
 
+* Error response: Require proper authorization
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Forbidden"
+    }
+    ```
+
 ### Edit a Reward belonging to the Current User
 
 Updates and returns a user's existing Reward.
