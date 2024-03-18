@@ -466,8 +466,8 @@ Returns all Tasks created by the user.
           "id": 1,
           "user_id": 1,
           "type": "habit",
-          "title": "Name",
-          "description": "wash the dishes",
+          "title": "Slay Dishes",
+          "description": "Join the battle against dirty dishes, armed with soap and sponge!",
           "difficulty": 4,
           "start_date": "2021-11-19 20:39:36",
           "repeats_every": 7,
@@ -495,11 +495,11 @@ Creates and returns a new Task for the user.
     ```json
     {
       "type": "habit",
-      "title": "Name",
-      "description": "wash the dishes",
-      "difficulty": 4,
+      "title": "Read Epic Tales",
+      "description": "Embark on literary adventures to realms unknown!",
+      "difficulty": 3,
       "start_date": "2021-11-19 20:39:36",
-      "repeats_every": 7,
+      "repeats_every": 1,
       "due_date": "2021-11-20 20:39:36"
     }
     ```
@@ -515,8 +515,8 @@ Creates and returns a new Task for the user.
       "id": 1,
       "user_id": 1,
       "type": "habit",
-      "title": "Name",
-      "description": "wash the dishes",
+      "title": "Slay Dishes",
+      "description": "Join the battle against dirty dishes, armed with soap and sponge!",
       "difficulty": 4,
       "start_date": "2021-11-19 20:39:36",
       "repeats_every": 7,
