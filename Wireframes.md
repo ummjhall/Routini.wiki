@@ -19,6 +19,9 @@
 ## Edit Reward Modal Component
 <img width="758" alt="edit_reward" src="https://github.com/ummjhall/Routini/assets/5157463/ff631f61-7ff9-4841-be48-d0228581defb">
 
+## Battle Gear Modal Component
+<img width="758" alt="battle_gear_modal" src="https://github.com/ummjhall/Routini/assets/5157463/900cb843-97ab-46a7-b5b7-02184493fb00">
+
 ## Navbar Component
 <img width="758" alt="navbar" src="https://github.com/ummjhall/Routini/assets/5157463/edfe364f-b8db-407b-95c2-d9e43fa44164">
 
