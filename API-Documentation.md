@@ -826,6 +826,24 @@ Deletes a user's existing Reward.
 
 ## INVENTORY
 
+### All Equipment endpoints
+
+All equipment endpoints require a user to have an avatar.
+
+* Request: Endpoints that require an avatar
+
+* Error response: User does not currently have an Avatar
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Avatar couldn't be found"
+    }
+    ```
+
 ### Get all Equipment available for purchase for the Current User
 
 Returns all Equipment the user can buy from the shop.
@@ -852,7 +870,7 @@ Returns all Equipment the user can buy from the shop.
           "name": "Dragonforge Helm of Legends",
           "description": "Forged in the heart of the dragon's lair, this rare helmet boasts impenetrable defenses and whispers tales of ancient heroes.",
           "cost": 100,
-          "image_url": "image url",
+          "image_url": "image url"
         }
       ]
     }
@@ -922,18 +940,6 @@ Adds a piece of Equipment to the user's inventory and returns it.
     }
     ```
 
-* Error response: User already owns specified Equipment
-  * Status Code: 400
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "message": "Equipment already owned"
-    }
-    ```
-
 * Error response: Couldn't find Equipment with the specified id
   * Status Code: 404
   * Headers:
@@ -946,15 +952,15 @@ Adds a piece of Equipment to the user's inventory and returns it.
     }
     ```
 
-* Error response: User does not currently have an Avatar
-  * Status Code: 404
+* Error response: User already owns specified Equipment
+  * Status Code: 400
   * Headers:
     * Content-Type: application/json
   * Body:
 
     ```json
     {
-      "message": "Avatar couldn't be found"
+      "message": "Equipment already owned"
     }
     ```
 
@@ -992,18 +998,6 @@ Renames the user's piece of Equipment specified by id and returns it.
     }
     ```
 
-* Error response: User doesn't own specified Equipment
-  * Status Code: 400
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "message": "Equipment unowned"
-    }
-    ```
-
 * Error response: Couldn't find Equipment with the specified id
   * Status Code: 404
   * Headers:
@@ -1013,6 +1007,18 @@ Renames the user's piece of Equipment specified by id and returns it.
     ```json
     {
       "message": "Equipment couldn't be found"
+    }
+    ```
+
+* Error response: User doesn't own specified Equipment
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Equipment unowned"
     }
     ```
 
@@ -1039,18 +1045,6 @@ Deletes a piece of owned Equipment from the user's inventory.
     }
     ```
 
-* Error response: User doesn't own specified Equipment
-  * Status Code: 400
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "message": "Equipment unowned"
-    }
-    ```
-
 * Error response: Couldn't find Equipment with the specified id
   * Status Code: 404
   * Headers:
@@ -1060,5 +1054,17 @@ Deletes a piece of owned Equipment from the user's inventory.
     ```json
     {
       "message": "Equipment couldn't be found"
+    }
+    ```
+
+* Error response: User doesn't own specified Equipment
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Equipment unowned"
     }
     ```
