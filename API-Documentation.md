@@ -604,6 +604,18 @@ Updates and returns a user's existing Task.
     }
     ```
 
+* Error response: Require proper authorization
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Forbidden"
+    }
+    ```
+
 ### Delete a Task belonging to the Current User
 
 Deletes a user's existing Task.
@@ -637,6 +649,18 @@ Deletes a user's existing Task.
     ```json
     {
       "message": "Task couldn't be found"
+    }
+    ```
+
+* Error response: Require proper authorization
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Forbidden"
     }
     ```
 
