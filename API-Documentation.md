@@ -454,7 +454,7 @@ Deletes the user's Avatar.
 
 ## TASKS
 
-### Get all Tasks of the Current User
+### Get all of the Current User's Tasks
 
 Returns all Tasks created by the user.
 
