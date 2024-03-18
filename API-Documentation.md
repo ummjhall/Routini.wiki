@@ -339,6 +339,18 @@ Creates and returns the user's Avatar.
     }
     ```
 
+* Error response: User already has an Avatar
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "User already has an Avatar"
+    }
+    ```
+
 ### Edit the Current User's Avatar
 
 Edits the Avatar's name/bio;  
