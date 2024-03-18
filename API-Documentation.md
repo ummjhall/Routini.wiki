@@ -896,24 +896,8 @@ Returns all Equipment the user can buy from the shop.
         {
           "id": 1,
           "type": "head",
-          "name": "helmet name",
-          "description": "The best helmet ever.",
-          "cost": 100,
-          "image_url": "image url",
-        },
-        {
-          "id": 2,
-          "type": "main",
-          "name": "weapon name",
-          "description": "The best weapon ever.",
-          "cost": 100,
-          "image_url": "image url",
-        },
-        {
-          "id": 3,
-          "type": "armor",
-          "name": "armor name",
-          "description": "The best amor ever.",
+          "name": "Dragonforge Helm of Legends",
+          "description": "Forged in the heart of the dragon's lair, this rare helmet boasts impenetrable defenses and whispers tales of ancient heroes.",
           "cost": 100,
           "image_url": "image url",
         }
