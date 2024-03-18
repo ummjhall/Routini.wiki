@@ -1034,6 +1034,18 @@ Renames the user's piece of Equipment specified by id and returns it.
     }
     ```
 
+* Error response: User does not currently have an Avatar
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Avatar couldn't be found"
+    }
+    ```
+
 ### Remove a piece of Equipment from the Current User's inventory
 
 Deletes a piece of owned Equipment from the user's inventory.
