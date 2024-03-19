@@ -763,9 +763,9 @@ Updates and returns a user's existing Reward.
     ```json
     {
       "type": "custom",
-      "title": "Eat pizza",
-      "description": "My new description",
-      "cost": 22
+      "title": "Eat hamburger",
+      "description": "My updated description",
+      "cost": 25
     }
     ```
 
