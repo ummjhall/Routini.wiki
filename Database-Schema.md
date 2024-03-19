@@ -1,4 +1,4 @@
-<img width="600" alt="schema" src="https://github.com/ummjhall/Routini/assets/131756569/283e10ea-1b51-4012-939a-406d6736e8d4">
+<img width="600" alt="schema" src="https://github.com/ummjhall/Routini/assets/131756569/a9c99ece-49a9-4a9c-af20-50ac5e018f03">
 
 ### users
   id int [pk, increment]  
@@ -29,7 +29,7 @@
 ### tasks
   id int [pk, increment]  
   user_id int [not null]  
-  type enum [not null]  
+  type varchar [not null]  
   title varchar [not null]  
   description varchar  
   difficulty int [not null]  
@@ -49,7 +49,7 @@
 
 ### equipment
   id int [pk, increment]  
-  type enum [not null]  
+  type varchar [not null]  
   name varchar [not null]  
   description varchar [not null]  
   cost int [not null]  
@@ -59,7 +59,7 @@
 ### rewards
   id int [pk, increment]  
   user_id int [not null]  
-  type enum [not null]  
+  type varchar [not null]  
   title varchar [not null]  
   description varchar  
   cost int [not null]  
@@ -69,7 +69,7 @@
 ### images
   id int [pk, increment]  
   url varchar [not null]  
-  imageable_type enum [not null]  
+  imageable_type varchar [not null]  
   imageable_id int [not null]  
   created_at date  
   updated_at date  
