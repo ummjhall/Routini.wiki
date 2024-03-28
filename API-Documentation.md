@@ -1046,7 +1046,7 @@ Renames the user's piece of Equipment specified by id and returns it.
     }
     ```
 
-### Remove a piece of Equipment from the Current User's inventory
+### Sell or remove a piece of Equipment from the Current User's inventory
 
 Deletes a piece of owned Equipment from the user's inventory.
 
