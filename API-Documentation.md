@@ -275,9 +275,7 @@ Returns the user's Avatar.
   * Body:
 
     ```json
-    {
-      "message": "Avatar couldn't be found"
-    }
+    null
     ```
 
 ### Create Avatar for the Current User
